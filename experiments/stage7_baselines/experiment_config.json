@@ -1,0 +1,68 @@
+{
+  "stage": "Stage 7: Baseline Model Experiments",
+  "data_used": "data/splits/train_dev.csv ONLY (include_test=False)",
+  "test_holdout_touched": false,
+  "random_state": 42,
+  "primary_cv": {
+    "method": "StratifiedKFold",
+    "n_splits": 5,
+    "stratify_by": "region_cluster"
+  },
+  "diagnostic_spatial_cv": {
+    "method": "LeaveOneGroupOut",
+    "n_splits": 5,
+    "group_by": "region_cluster"
+  },
+  "models": [
+    {
+      "model_name": "Dummy_Mean",
+      "estimator": "DummyRegressor(strategy='mean')",
+      "model_family_preprocessor": "tree",
+      "log_target": false
+    },
+    {
+      "model_name": "Dummy_Median",
+      "estimator": "DummyRegressor(strategy='median')",
+      "model_family_preprocessor": "tree",
+      "log_target": false
+    },
+    {
+      "model_name": "LinearRegression_Raw",
+      "estimator": "LinearRegression()",
+      "model_family_preprocessor": "linear_ols",
+      "log_target": false
+    },
+    {
+      "model_name": "LinearRegression_Log1p",
+      "estimator": "TransformedTargetRegressor(LinearRegression(), log1p/expm1)",
+      "model_family_preprocessor": "linear_ols",
+      "log_target": true
+    },
+    {
+      "model_name": "DecisionTree_Default",
+      "estimator": "DecisionTreeRegressor(random_state=42)",
+      "model_family_preprocessor": "tree",
+      "log_target": false
+    },
+    {
+      "model_name": "DecisionTree_Shallow_d4",
+      "estimator": "DecisionTreeRegressor(max_depth=4, min_samples_leaf=5, random_state=42)",
+      "model_family_preprocessor": "tree",
+      "log_target": false
+    }
+  ],
+  "targets": [
+    "lead_mg_kg",
+    "cadmium_mg_kg",
+    "chromium_mg_kg",
+    "nickel_mg_kg",
+    "zinc_mg_kg",
+    "copper_mg_kg",
+    "arsenic_mg_kg"
+  ],
+  "output_files": [
+    "experiments/stage7_baselines/baseline_cv_results.csv",
+    "experiments/stage7_baselines/baseline_feature_ablation.csv",
+    "experiments/stage7_baselines/baseline_loro_spatial_cv.csv"
+  ]
+}

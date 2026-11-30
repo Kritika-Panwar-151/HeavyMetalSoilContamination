@@ -1,0 +1,209 @@
+{
+  "stage": "Stage 3: Data Cleaning",
+  "raw_dataset": {
+    "path": "C:\\LOCAL DISK-D\\Projects\\HeavyMetal\\HeavyMetalSoilContamination\\DataSet.csv",
+    "sha256": "0b9d55a35de0b78e2b721f1dfb7fd140a87ec3169938965e1afecd246cd084d5",
+    "verified_unmodified": true,
+    "rows": 451,
+    "columns": 22,
+    "column_names": [
+      "sample_id",
+      "region_cluster",
+      "latitude",
+      "longitude",
+      "soil_depth_cm",
+      "sampling_year",
+      "land_use",
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "lead_mg_kg",
+      "cadmium_mg_kg",
+      "chromium_mg_kg",
+      "nickel_mg_kg",
+      "zinc_mg_kg",
+      "copper_mg_kg",
+      "arsenic_mg_kg",
+      "analytical_method",
+      "qc_status"
+    ]
+  },
+  "cleaned_dataset": {
+    "path": "C:\\LOCAL DISK-D\\Projects\\HeavyMetal\\HeavyMetalSoilContamination\\data\\processed\\cleaned_soil_dataset.csv",
+    "sha256": "e1ada8c30e776c42a6a8f3a8e74b9a968d2d85915df2ad1265ca6d7c9e02abfc",
+    "rows": 448,
+    "columns": 19,
+    "column_names": [
+      "sample_id",
+      "region_cluster",
+      "latitude",
+      "longitude",
+      "sampling_year",
+      "land_use",
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "lead_mg_kg",
+      "cadmium_mg_kg",
+      "chromium_mg_kg",
+      "nickel_mg_kg",
+      "zinc_mg_kg",
+      "copper_mg_kg",
+      "arsenic_mg_kg"
+    ],
+    "dtypes": {
+      "sample_id": "string",
+      "region_cluster": "string",
+      "latitude": "float64",
+      "longitude": "float64",
+      "sampling_year": "int64",
+      "land_use": "string",
+      "soil_ph": "float64",
+      "soil_ec_dSm": "float64",
+      "soc_pct": "float64",
+      "clay_pct": "float64",
+      "silt_pct": "float64",
+      "sand_pct": "float64",
+      "lead_mg_kg": "float64",
+      "cadmium_mg_kg": "float64",
+      "chromium_mg_kg": "float64",
+      "nickel_mg_kg": "float64",
+      "zinc_mg_kg": "float64",
+      "copper_mg_kg": "float64",
+      "arsenic_mg_kg": "float64"
+    },
+    "missing_counts": {
+      "sample_id": 0,
+      "region_cluster": 0,
+      "latitude": 0,
+      "longitude": 0,
+      "sampling_year": 0,
+      "land_use": 0,
+      "soil_ph": 0,
+      "soil_ec_dSm": 6,
+      "soc_pct": 0,
+      "clay_pct": 0,
+      "silt_pct": 0,
+      "sand_pct": 0,
+      "lead_mg_kg": 0,
+      "cadmium_mg_kg": 0,
+      "chromium_mg_kg": 0,
+      "nickel_mg_kg": 0,
+      "zinc_mg_kg": 0,
+      "copper_mg_kg": 0,
+      "arsenic_mg_kg": 14
+    },
+    "missing_pct": {
+      "sample_id": 0.0,
+      "region_cluster": 0.0,
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "sampling_year": 0.0,
+      "land_use": 0.0,
+      "soil_ph": 0.0,
+      "soil_ec_dSm": 1.34,
+      "soc_pct": 0.0,
+      "clay_pct": 0.0,
+      "silt_pct": 0.0,
+      "sand_pct": 0.0,
+      "lead_mg_kg": 0.0,
+      "cadmium_mg_kg": 0.0,
+      "chromium_mg_kg": 0.0,
+      "nickel_mg_kg": 0.0,
+      "zinc_mg_kg": 0.0,
+      "copper_mg_kg": 0.0,
+      "arsenic_mg_kg": 3.12
+    }
+  },
+  "operations_performed_model_independent": {
+    "whitespace_trimmed_cells": {},
+    "exact_duplicates_removed": {
+      "count": 3,
+      "records": [
+        {
+          "sample_id": "TN_SOIL_0006",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "sampling_year": 2023,
+          "land_use": "Agricultural",
+          "raw_row_index_0based": 448,
+          "raw_csv_line_number": 450
+        },
+        {
+          "sample_id": "TN_SOIL_0007",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "sampling_year": 2021,
+          "land_use": "Industrial-Adjacent",
+          "raw_row_index_0based": 449,
+          "raw_csv_line_number": 451
+        },
+        {
+          "sample_id": "TN_SOIL_0008",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "sampling_year": 2023,
+          "land_use": "Agricultural",
+          "raw_row_index_0based": 450,
+          "raw_csv_line_number": 452
+        }
+      ]
+    },
+    "zero_variance_columns_removed": {
+      "soil_depth_cm": {
+        "sole_value": "0-15",
+        "non_null_count": 448,
+        "reason": "Zero variance across 100% of records; preserved in metadata/report only."
+      },
+      "analytical_method": {
+        "sole_value": "ICP-MS / AAS (EPA 3050B)",
+        "non_null_count": 448,
+        "reason": "Zero variance across 100% of records; preserved in metadata/report only."
+      },
+      "qc_status": {
+        "sole_value": "PASSED",
+        "non_null_count": 448,
+        "reason": "Zero variance across 100% of records; preserved in metadata/report only."
+      }
+    },
+    "outliers_removed_count": 0,
+    "missing_values_imputed_count": 0,
+    "unit_conversions_applied": 0
+  },
+  "non_feature_and_leakage_flags": {
+    "identifier_column_retained_for_traceability": "sample_id (strictly ordered by region_cluster; MUST be excluded from model inputs)",
+    "cross_target_leakage_warning": "Never use other heavy metal columns as predictors for a target heavy metal unless explicitly designed as a cross-metal proxy experiment.",
+    "spatial_columns_requiring_stage4_decision": [
+      "region_cluster",
+      "latitude",
+      "longitude"
+    ],
+    "temporal_column_requiring_stage4_decision": [
+      "sampling_year"
+    ],
+    "compositional_collinearity_group": [
+      "clay_pct",
+      "silt_pct",
+      "sand_pct"
+    ]
+  },
+  "flagged_unverifiable_artifacts_preserved_unmodified": {
+    "longitude_clamped_at_80_3": 28,
+    "latitude_clamped_at_13_5": 6,
+    "distinct_samples_at_corner_13_5_80_3": 3,
+    "soc_pct_at_lower_bound_0_15": 35,
+    "silt_pct_below_5_0": 91,
+    "soil_ph_at_4_8_or_9_2": 6
+  },
+  "deferred_to_stage6_training_only_preprocessing": [
+    "Leakage-safe imputation of soil_ec_dSm (6 missing values, 1.34%) using training-fold-only imputer (recommended: median or iterative imputer inside Pipeline).",
+    "Do NOT impute arsenic_mg_kg target missing values (14 missing, 3.12%); drop/mask missing-target rows specifically for Arsenic training/evaluation.",
+    "Feature scaling (e.g., StandardScaler / RobustScaler) fitted strictly on training folds for scale-sensitive models.",
+    "Categorical encoding (OneHotEncoder) fitted strictly on training folds.",
+    "Handling exact texture collinearity (clay+silt+sand=100%) for linear models.",
+    "Optional target log1p transformation (TransformedTargetRegressor) evaluated inside CV."
+  ]
+}

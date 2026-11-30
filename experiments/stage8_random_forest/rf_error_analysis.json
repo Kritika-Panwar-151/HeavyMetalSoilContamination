@@ -1,0 +1,401 @@
+{
+  "lead_mg_kg": {
+    "best_rf_variant": "RF_Leaf5_Sqrt_Raw",
+    "mean_bias_all_mg_kg": -0.2154,
+    "p90_threshold_mg_kg": 74.658,
+    "top10pct_mean_bias_obs_minus_pred": 30.872,
+    "top10pct_mae": 31.14,
+    "lower90pct_mae": 10.611,
+    "mae_by_region": {
+      "Cauvery_Delta": 8.08,
+      "Chennai_Ennore": 26.523,
+      "Coimbatore_Tiruppur": 8.375,
+      "Ranipet_Vellore": 15.637,
+      "Salem_Dharmapuri": 9.848
+    },
+    "top5_largest_errors": [
+      {
+        "sample_id": "TN_SOIL_0419",
+        "region_cluster": "Chennai_Ennore",
+        "land_use": "Agricultural",
+        "y_true": 148.59,
+        "y_pred": 68.468,
+        "residual": 80.122
+      },
+      {
+        "sample_id": "TN_SOIL_0433",
+        "region_cluster": "Chennai_Ennore",
+        "land_use": "Agricultural",
+        "y_true": 119.52,
+        "y_pred": 58.238,
+        "residual": 61.282
+      },
+      {
+        "sample_id": "TN_SOIL_0401",
+        "region_cluster": "Chennai_Ennore",
+        "land_use": "Industrial-Adjacent",
+        "y_true": 123.17,
+        "y_pred": 63.766,
+        "residual": 59.404
+      },
+      {
+        "sample_id": "TN_SOIL_0430",
+        "region_cluster": "Chennai_Ennore",
+        "land_use": "Urban/Peri-Urban",
+        "y_true": 127.34,
+        "y_pred": 68.962,
+        "residual": 58.378
+      },
+      {
+        "sample_id": "TN_SOIL_0127",
+        "region_cluster": "Ranipet_Vellore",
+        "land_use": "Urban/Peri-Urban",
+        "y_true": 95.14,
+        "y_pred": 43.612,
+        "residual": 51.528
+      }
+    ]
+  },
+  "cadmium_mg_kg": {
+    "best_rf_variant": "RF_Leaf5_Sqrt_Raw",
+    "mean_bias_all_mg_kg": -0.0028,
+    "p90_threshold_mg_kg": 1.367,
+    "top10pct_mean_bias_obs_minus_pred": 1.016,
+    "top10pct_mae": 1.017,
+    "lower90pct_mae": 0.266,
+    "mae_by_region": {
+      "Cauvery_Delta": 0.324,
+      "Chennai_Ennore": 0.425,
+      "Coimbatore_Tiruppur": 0.17,
+      "Ranipet_Vellore": 0.591,
+      "Salem_Dharmapuri": 0.243
+    },
+    "top5_largest_errors": [
+      {
+        "sample_id": "TN_SOIL_0154",
+        "region_cluster": "Ranipet_Vellore",
+        "land_use": "Agricultural",
+        "y_true": 4.43,
+        "y_pred": 1.244,
+        "residual": 3.186
+      },
+      {
+        "sample_id": "TN_SOIL_0158",
+        "region_cluster": "Ranipet_Vellore",
+        "land_use": "Urban/Peri-Urban",
+        "y_true": 3.698,
+        "y_pred": 0.994,
+        "residual": 2.704
+      },
+      {
+        "sample_id": "TN_SOIL_0174",
+        "region_cluster": "Ranipet_Vellore",
+        "land_use": "Agricultural",
+        "y_true": 2.965,
+        "y_pred": 0.799,
+        "residual": 2.166
+      },
+      {
+        "sample_id": "TN_SOIL_0420",
+        "region_cluster": "Chennai_Ennore",
+        "land_use": "Urban/Peri-Urban",
+        "y_true": 3.096,
+        "y_pred": 0.946,
+        "residual": 2.15
+      },
+      {
+        "sample_id": "TN_SOIL_0385",
+        "region_cluster": "Chennai_Ennore",
+        "land_use": "Vegetation/Fallow",
+        "y_true": 2.87,
+        "y_pred": 1.051,
+        "residual": 1.819
+      }
+    ]
+  },
+  "chromium_mg_kg": {
+    "best_rf_variant": "RF_Leaf5_Sqrt_Raw",
+    "mean_bias_all_mg_kg": -0.3017,
+    "p90_threshold_mg_kg": 233.222,
+    "top10pct_mean_bias_obs_minus_pred": 149.909,
+    "top10pct_mae": 149.909,
+    "lower90pct_mae": 36.377,
+    "mae_by_region": {
+      "Cauvery_Delta": 19.321,
+      "Chennai_Ennore": 31.062,
+      "Coimbatore_Tiruppur": 65.064,
+      "Ranipet_Vellore": 72.993,
+      "Salem_Dharmapuri": 50.609
+    },
+    "top5_largest_errors": [
+      {
+        "sample_id": "TN_SOIL_0142",
+        "region_cluster": "Ranipet_Vellore",
+        "land_use": "Urban/Peri-Urban",
+        "y_true": 896.82,
+        "y_pred": 204.503,
+        "residual": 692.317
+      },
+      {
+        "sample_id": "TN_SOIL_0111",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Industrial-Adjacent",
+        "y_true": 442.4,
+        "y_pred": 121.242,
+        "residual": 321.158
+      },
+      {
+        "sample_id": "TN_SOIL_0069",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Agricultural",
+        "y_true": 414.72,
+        "y_pred": 137.739,
+        "residual": 276.981
+      },
+      {
+        "sample_id": "TN_SOIL_0076",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Vegetation/Fallow",
+        "y_true": 365.21,
+        "y_pred": 118.153,
+        "residual": 247.057
+      },
+      {
+        "sample_id": "TN_SOIL_0348",
+        "region_cluster": "Salem_Dharmapuri",
+        "land_use": "Agricultural",
+        "y_true": 359.93,
+        "y_pred": 122.598,
+        "residual": 237.332
+      }
+    ]
+  },
+  "nickel_mg_kg": {
+    "best_rf_variant": "RF_Leaf5_Sqrt_Raw",
+    "mean_bias_all_mg_kg": -0.0051,
+    "p90_threshold_mg_kg": 90.252,
+    "top10pct_mean_bias_obs_minus_pred": 42.166,
+    "top10pct_mae": 42.166,
+    "lower90pct_mae": 12.483,
+    "mae_by_region": {
+      "Cauvery_Delta": 10.951,
+      "Chennai_Ennore": 19.502,
+      "Coimbatore_Tiruppur": 11.692,
+      "Ranipet_Vellore": 11.318,
+      "Salem_Dharmapuri": 31.093
+    },
+    "top5_largest_errors": [
+      {
+        "sample_id": "TN_SOIL_0357",
+        "region_cluster": "Salem_Dharmapuri",
+        "land_use": "Agricultural",
+        "y_true": 187.63,
+        "y_pred": 84.758,
+        "residual": 102.872
+      },
+      {
+        "sample_id": "TN_SOIL_0337",
+        "region_cluster": "Salem_Dharmapuri",
+        "land_use": "Agricultural",
+        "y_true": 175.26,
+        "y_pred": 74.72,
+        "residual": 100.54
+      },
+      {
+        "sample_id": "TN_SOIL_0320",
+        "region_cluster": "Salem_Dharmapuri",
+        "land_use": "Industrial-Adjacent",
+        "y_true": 175.87,
+        "y_pred": 77.365,
+        "residual": 98.505
+      },
+      {
+        "sample_id": "TN_SOIL_0366",
+        "region_cluster": "Salem_Dharmapuri",
+        "land_use": "Agricultural",
+        "y_true": 167.96,
+        "y_pred": 84.638,
+        "residual": 83.322
+      },
+      {
+        "sample_id": "TN_SOIL_0445",
+        "region_cluster": "Chennai_Ennore",
+        "land_use": "Vegetation/Fallow",
+        "y_true": 160.09,
+        "y_pred": 79.922,
+        "residual": 80.168
+      }
+    ]
+  },
+  "zinc_mg_kg": {
+    "best_rf_variant": "RF_Leaf5_Sqrt_Raw",
+    "mean_bias_all_mg_kg": 0.0573,
+    "p90_threshold_mg_kg": 158.262,
+    "top10pct_mean_bias_obs_minus_pred": 90.723,
+    "top10pct_mae": 90.723,
+    "lower90pct_mae": 27.946,
+    "mae_by_region": {
+      "Cauvery_Delta": 32.408,
+      "Chennai_Ennore": 23.019,
+      "Coimbatore_Tiruppur": 54.675,
+      "Ranipet_Vellore": 25.073,
+      "Salem_Dharmapuri": 27.705
+    },
+    "top5_largest_errors": [
+      {
+        "sample_id": "TN_SOIL_0100",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Urban/Peri-Urban",
+        "y_true": 492.45,
+        "y_pred": 123.548,
+        "residual": 368.902
+      },
+      {
+        "sample_id": "TN_SOIL_0023",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Industrial-Adjacent",
+        "y_true": 350.95,
+        "y_pred": 156.632,
+        "residual": 194.318
+      },
+      {
+        "sample_id": "TN_SOIL_0074",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Vegetation/Fallow",
+        "y_true": 275.62,
+        "y_pred": 118.034,
+        "residual": 157.586
+      },
+      {
+        "sample_id": "TN_SOIL_0015",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Vegetation/Fallow",
+        "y_true": 285.38,
+        "y_pred": 129.22,
+        "residual": 156.16
+      },
+      {
+        "sample_id": "TN_SOIL_0093",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Urban/Peri-Urban",
+        "y_true": 269.07,
+        "y_pred": 120.058,
+        "residual": 149.012
+      }
+    ]
+  },
+  "copper_mg_kg": {
+    "best_rf_variant": "RF_Leaf5_Sqrt_Raw",
+    "mean_bias_all_mg_kg": -0.1218,
+    "p90_threshold_mg_kg": 79.768,
+    "top10pct_mean_bias_obs_minus_pred": 38.084,
+    "top10pct_mae": 38.084,
+    "lower90pct_mae": 11.736,
+    "mae_by_region": {
+      "Cauvery_Delta": 13.109,
+      "Chennai_Ennore": 11.13,
+      "Coimbatore_Tiruppur": 22.499,
+      "Ranipet_Vellore": 9.432,
+      "Salem_Dharmapuri": 13.231
+    },
+    "top5_largest_errors": [
+      {
+        "sample_id": "TN_SOIL_0016",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Agricultural",
+        "y_true": 159.73,
+        "y_pred": 68.955,
+        "residual": 90.775
+      },
+      {
+        "sample_id": "TN_SOIL_0064",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Urban/Peri-Urban",
+        "y_true": 146.73,
+        "y_pred": 62.782,
+        "residual": 83.948
+      },
+      {
+        "sample_id": "TN_SOIL_0053",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Agricultural",
+        "y_true": 146.75,
+        "y_pred": 71.646,
+        "residual": 75.104
+      },
+      {
+        "sample_id": "TN_SOIL_0093",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Urban/Peri-Urban",
+        "y_true": 123.21,
+        "y_pred": 62.58,
+        "residual": 60.63
+      },
+      {
+        "sample_id": "TN_SOIL_0252",
+        "region_cluster": "Cauvery_Delta",
+        "land_use": "Agricultural",
+        "y_true": 106.49,
+        "y_pred": 46.354,
+        "residual": 60.136
+      }
+    ]
+  },
+  "arsenic_mg_kg": {
+    "best_rf_variant": "RF_Leaf5_Sqrt_Raw",
+    "mean_bias_all_mg_kg": -0.0238,
+    "p90_threshold_mg_kg": 8.422,
+    "top10pct_mean_bias_obs_minus_pred": 6.477,
+    "top10pct_mae": 6.477,
+    "lower90pct_mae": 1.543,
+    "mae_by_region": {
+      "Cauvery_Delta": 1.809,
+      "Chennai_Ennore": 2.379,
+      "Coimbatore_Tiruppur": 2.315,
+      "Ranipet_Vellore": 1.84,
+      "Salem_Dharmapuri": 1.906
+    },
+    "top5_largest_errors": [
+      {
+        "sample_id": "TN_SOIL_0424",
+        "region_cluster": "Chennai_Ennore",
+        "land_use": "Industrial-Adjacent",
+        "y_true": 16.19,
+        "y_pred": 4.914,
+        "residual": 11.276
+      },
+      {
+        "sample_id": "TN_SOIL_0218",
+        "region_cluster": "Cauvery_Delta",
+        "land_use": "Agricultural",
+        "y_true": 15.8,
+        "y_pred": 4.531,
+        "residual": 11.269
+      },
+      {
+        "sample_id": "TN_SOIL_0076",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Vegetation/Fallow",
+        "y_true": 16.35,
+        "y_pred": 5.347,
+        "residual": 11.003
+      },
+      {
+        "sample_id": "TN_SOIL_0090",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Agricultural",
+        "y_true": 16.53,
+        "y_pred": 5.596,
+        "residual": 10.934
+      },
+      {
+        "sample_id": "TN_SOIL_0060",
+        "region_cluster": "Coimbatore_Tiruppur",
+        "land_use": "Agricultural",
+        "y_true": 15.49,
+        "y_pred": 5.022,
+        "residual": 10.468
+      }
+    ]
+  }
+}

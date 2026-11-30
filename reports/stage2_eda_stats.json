@@ -1,0 +1,1495 @@
+{
+  "distribution_stats": {
+    "soil_ph": {
+      "n": 451,
+      "mean": 7.1542,
+      "median": 7.18,
+      "std": 0.8139,
+      "iqr": 1.125,
+      "min": 4.8,
+      "max": 9.2,
+      "p95": 8.535,
+      "p99": 9.08,
+      "skewness": -0.0384,
+      "kurtosis": -0.0551,
+      "diagnostic_log1p_skewness": -0.343,
+      "shapiro_W": 0.9967,
+      "shapiro_p": 0.47941227505772427,
+      "iqr_lower_fence": 4.9125,
+      "iqr_upper_fence": 9.4125,
+      "n_low_iqr": 3,
+      "n_high_iqr": 0,
+      "n_extreme_3iqr": 0
+    },
+    "soil_ec_dSm": {
+      "n": 445,
+      "mean": 0.7013,
+      "median": 0.607,
+      "std": 0.4658,
+      "iqr": 0.488,
+      "min": 0.105,
+      "max": 4.5,
+      "p95": 1.5036,
+      "p99": 2.2827,
+      "skewness": 2.7512,
+      "kurtosis": 14.5702,
+      "diagnostic_log1p_skewness": 1.0697,
+      "shapiro_W": 0.804,
+      "shapiro_p": 7.938823068794245e-23,
+      "iqr_lower_fence": -0.335,
+      "iqr_upper_fence": 1.617,
+      "n_low_iqr": 0,
+      "n_high_iqr": 16,
+      "n_extreme_3iqr": 4
+    },
+    "soc_pct": {
+      "n": 451,
+      "mean": 0.6952,
+      "median": 0.581,
+      "std": 0.4767,
+      "iqr": 0.5785,
+      "min": 0.15,
+      "max": 2.8,
+      "p95": 1.698,
+      "p99": 2.105,
+      "skewness": 1.3153,
+      "kurtosis": 1.9339,
+      "diagnostic_log1p_skewness": 0.6502,
+      "shapiro_W": 0.8908,
+      "shapiro_p": 2.2210685665975748e-17,
+      "iqr_lower_fence": -0.5192,
+      "iqr_upper_fence": 1.7948,
+      "n_low_iqr": 0,
+      "n_high_iqr": 19,
+      "n_extreme_3iqr": 2
+    },
+    "clay_pct": {
+      "n": 451,
+      "mean": 27.4201,
+      "median": 27.86,
+      "std": 9.3593,
+      "iqr": 13.015,
+      "min": 5.0,
+      "max": 54.93,
+      "p95": 42.56,
+      "p99": 47.85,
+      "skewness": -0.0126,
+      "kurtosis": -0.4248,
+      "diagnostic_log1p_skewness": -1.0186,
+      "shapiro_W": 0.9952,
+      "shapiro_p": 0.18383059038870664,
+      "iqr_lower_fence": 1.2925,
+      "iqr_upper_fence": 53.3525,
+      "n_low_iqr": 0,
+      "n_high_iqr": 1,
+      "n_extreme_3iqr": 0
+    },
+    "silt_pct": {
+      "n": 451,
+      "mean": 20.5312,
+      "median": 19.55,
+      "std": 13.2945,
+      "iqr": 22.825,
+      "min": 3.94,
+      "max": 58.93,
+      "p95": 44.735,
+      "p99": 49.57,
+      "skewness": 0.4602,
+      "kurtosis": -0.8067,
+      "diagnostic_log1p_skewness": -0.3435,
+      "shapiro_W": 0.931,
+      "shapiro_p": 1.4224968910285966e-13,
+      "iqr_lower_fence": -26.6325,
+      "iqr_upper_fence": 64.6675,
+      "n_low_iqr": 0,
+      "n_high_iqr": 0,
+      "n_extreme_3iqr": 0
+    },
+    "sand_pct": {
+      "n": 451,
+      "mean": 52.0487,
+      "median": 52.41,
+      "std": 10.8123,
+      "iqr": 14.45,
+      "min": 19.84,
+      "max": 79.2,
+      "p95": 68.98,
+      "p99": 72.75,
+      "skewness": -0.2184,
+      "kurtosis": -0.3579,
+      "diagnostic_log1p_skewness": -0.8001,
+      "shapiro_W": 0.993,
+      "shapiro_p": 0.03481292962870971,
+      "iqr_lower_fence": 23.47,
+      "iqr_upper_fence": 81.27,
+      "n_low_iqr": 1,
+      "n_high_iqr": 0,
+      "n_extreme_3iqr": 0
+    },
+    "lead_mg_kg": {
+      "n": 451,
+      "mean": 36.9361,
+      "median": 29.56,
+      "std": 26.0039,
+      "iqr": 24.995,
+      "min": 4.78,
+      "max": 171.57,
+      "p95": 93.75,
+      "p99": 121.385,
+      "skewness": 1.7871,
+      "kurtosis": 3.6191,
+      "diagnostic_log1p_skewness": 0.2785,
+      "shapiro_W": 0.8248,
+      "shapiro_p": 7.799987570455555e-22,
+      "iqr_lower_fence": -18.3475,
+      "iqr_upper_fence": 81.6325,
+      "n_low_iqr": 0,
+      "n_high_iqr": 35,
+      "n_extreme_3iqr": 7
+    },
+    "cadmium_mg_kg": {
+      "n": 451,
+      "mean": 0.7014,
+      "median": 0.569,
+      "std": 0.5432,
+      "iqr": 0.5655,
+      "min": 0.074,
+      "max": 4.43,
+      "p95": 1.7015,
+      "p99": 2.746,
+      "skewness": 2.4258,
+      "kurtosis": 9.0818,
+      "diagnostic_log1p_skewness": 1.1601,
+      "shapiro_W": 0.7911,
+      "shapiro_p": 1.2335526443401956e-23,
+      "iqr_lower_fence": -0.5107,
+      "iqr_upper_fence": 1.7512,
+      "n_low_iqr": 0,
+      "n_high_iqr": 22,
+      "n_extreme_3iqr": 6
+    },
+    "chromium_mg_kg": {
+      "n": 451,
+      "mean": 114.6584,
+      "median": 85.48,
+      "std": 94.8886,
+      "iqr": 110.66,
+      "min": 9.98,
+      "max": 896.82,
+      "p95": 300.41,
+      "p99": 410.035,
+      "skewness": 2.3143,
+      "kurtosis": 10.8203,
+      "diagnostic_log1p_skewness": 0.0047,
+      "shapiro_W": 0.8104,
+      "shapiro_p": 1.233522211922463e-22,
+      "iqr_lower_fence": -118.515,
+      "iqr_upper_fence": 324.125,
+      "n_low_iqr": 0,
+      "n_high_iqr": 17,
+      "n_extreme_3iqr": 1
+    },
+    "nickel_mg_kg": {
+      "n": 451,
+      "mean": 46.7781,
+      "median": 35.79,
+      "std": 32.3362,
+      "iqr": 32.655,
+      "min": 10.86,
+      "max": 255.27,
+      "p95": 114.18,
+      "p99": 164.025,
+      "skewness": 2.0781,
+      "kurtosis": 6.1018,
+      "diagnostic_log1p_skewness": 0.4348,
+      "shapiro_W": 0.8055,
+      "shapiro_p": 6.728489065834629e-23,
+      "iqr_lower_fence": -23.4525,
+      "iqr_upper_fence": 107.1675,
+      "n_low_iqr": 0,
+      "n_high_iqr": 26,
+      "n_extreme_3iqr": 6
+    },
+    "zinc_mg_kg": {
+      "n": 451,
+      "mean": 86.2843,
+      "median": 69.7,
+      "std": 55.1345,
+      "iqr": 57.805,
+      "min": 14.07,
+      "max": 492.45,
+      "p95": 194.565,
+      "p99": 266.885,
+      "skewness": 2.1459,
+      "kurtosis": 8.2107,
+      "diagnostic_log1p_skewness": 0.1895,
+      "shapiro_W": 0.8304,
+      "shapiro_p": 1.6440587758910746e-21,
+      "iqr_lower_fence": -36.8625,
+      "iqr_upper_fence": 194.3575,
+      "n_low_iqr": 0,
+      "n_high_iqr": 23,
+      "n_extreme_3iqr": 3
+    },
+    "copper_mg_kg": {
+      "n": 451,
+      "mean": 46.721,
+      "median": 41.63,
+      "std": 24.4735,
+      "iqr": 27.59,
+      "min": 9.12,
+      "max": 159.73,
+      "p95": 92.015,
+      "p99": 123.98,
+      "skewness": 1.3876,
+      "kurtosis": 2.5537,
+      "diagnostic_log1p_skewness": 0.0311,
+      "shapiro_W": 0.9004,
+      "shapiro_p": 1.4246538875529103e-16,
+      "iqr_lower_fence": -11.685,
+      "iqr_upper_fence": 98.675,
+      "n_low_iqr": 0,
+      "n_high_iqr": 19,
+      "n_extreme_3iqr": 3
+    },
+    "arsenic_mg_kg": {
+      "n": 437,
+      "mean": 5.0567,
+      "median": 4.36,
+      "std": 2.7585,
+      "iqr": 2.88,
+      "min": 1.03,
+      "max": 16.53,
+      "p95": 10.858,
+      "p99": 14.9608,
+      "skewness": 1.5797,
+      "kurtosis": 2.8957,
+      "diagnostic_log1p_skewness": 0.4058,
+      "shapiro_W": 0.8672,
+      "shapiro_p": 7.622469728113699e-19,
+      "iqr_lower_fence": -1.1,
+      "iqr_upper_fence": 10.42,
+      "n_low_iqr": 0,
+      "n_high_iqr": 26,
+      "n_extreme_3iqr": 5
+    }
+  },
+  "kw_soil_by_region": {
+    "soil_ph": {
+      "H": 4.79,
+      "p": 0.3095556401023832,
+      "eta2_H": 0.0018
+    },
+    "soil_ec_dSm": {
+      "H": 1.84,
+      "p": 0.7660537604536192,
+      "eta2_H": 0.0
+    },
+    "soc_pct": {
+      "H": 3.53,
+      "p": 0.47310028272384186,
+      "eta2_H": 0.0
+    },
+    "clay_pct": {
+      "H": 11.04,
+      "p": 0.026073699014195855,
+      "eta2_H": 0.0158
+    },
+    "silt_pct": {
+      "H": 8.8,
+      "p": 0.06636858107746305,
+      "eta2_H": 0.0108
+    },
+    "sand_pct": {
+      "H": 7.86,
+      "p": 0.09675328528096559,
+      "eta2_H": 0.0087
+    }
+  },
+  "land_use_metal_medians": {
+    "lead_mg_kg": {
+      "Agricultural": 27.98,
+      "Industrial-Adjacent": 30.23,
+      "Urban/Peri-Urban": 32.34,
+      "Vegetation/Fallow": 28.13
+    },
+    "cadmium_mg_kg": {
+      "Agricultural": 0.57,
+      "Industrial-Adjacent": 0.52,
+      "Urban/Peri-Urban": 0.57,
+      "Vegetation/Fallow": 0.68
+    },
+    "chromium_mg_kg": {
+      "Agricultural": 89.66,
+      "Industrial-Adjacent": 67.56,
+      "Urban/Peri-Urban": 108.07,
+      "Vegetation/Fallow": 76.72
+    },
+    "nickel_mg_kg": {
+      "Agricultural": 35.65,
+      "Industrial-Adjacent": 37.62,
+      "Urban/Peri-Urban": 35.8,
+      "Vegetation/Fallow": 34.58
+    },
+    "zinc_mg_kg": {
+      "Agricultural": 72.01,
+      "Industrial-Adjacent": 69.2,
+      "Urban/Peri-Urban": 67.45,
+      "Vegetation/Fallow": 64.97
+    },
+    "copper_mg_kg": {
+      "Agricultural": 41.0,
+      "Industrial-Adjacent": 40.56,
+      "Urban/Peri-Urban": 42.22,
+      "Vegetation/Fallow": 42.19
+    },
+    "arsenic_mg_kg": {
+      "Agricultural": 4.56,
+      "Industrial-Adjacent": 4.21,
+      "Urban/Peri-Urban": 4.11,
+      "Vegetation/Fallow": 4.46
+    }
+  },
+  "land_use_metal_means": {
+    "lead_mg_kg": {
+      "Agricultural": 36.99,
+      "Industrial-Adjacent": 36.33,
+      "Urban/Peri-Urban": 38.58,
+      "Vegetation/Fallow": 35.38
+    },
+    "cadmium_mg_kg": {
+      "Agricultural": 0.67,
+      "Industrial-Adjacent": 0.62,
+      "Urban/Peri-Urban": 0.79,
+      "Vegetation/Fallow": 0.82
+    },
+    "chromium_mg_kg": {
+      "Agricultural": 115.83,
+      "Industrial-Adjacent": 105.33,
+      "Urban/Peri-Urban": 128.88,
+      "Vegetation/Fallow": 104.58
+    },
+    "nickel_mg_kg": {
+      "Agricultural": 48.18,
+      "Industrial-Adjacent": 49.59,
+      "Urban/Peri-Urban": 42.04,
+      "Vegetation/Fallow": 43.88
+    },
+    "zinc_mg_kg": {
+      "Agricultural": 85.97,
+      "Industrial-Adjacent": 85.74,
+      "Urban/Peri-Urban": 86.83,
+      "Vegetation/Fallow": 87.55
+    },
+    "copper_mg_kg": {
+      "Agricultural": 45.9,
+      "Industrial-Adjacent": 44.53,
+      "Urban/Peri-Urban": 48.67,
+      "Vegetation/Fallow": 50.4
+    },
+    "arsenic_mg_kg": {
+      "Agricultural": 5.24,
+      "Industrial-Adjacent": 4.69,
+      "Urban/Peri-Urban": 5.02,
+      "Vegetation/Fallow": 4.97
+    }
+  },
+  "region_soil_means": {
+    "soil_ph": {
+      "Cauvery_Delta": 7.03,
+      "Chennai_Ennore": 7.283,
+      "Coimbatore_Tiruppur": 7.145,
+      "Ranipet_Vellore": 7.157,
+      "Salem_Dharmapuri": 7.246
+    },
+    "soil_ec_dSm": {
+      "Cauvery_Delta": 0.721,
+      "Chennai_Ennore": 0.719,
+      "Coimbatore_Tiruppur": 0.683,
+      "Ranipet_Vellore": 0.679,
+      "Salem_Dharmapuri": 0.711
+    },
+    "soc_pct": {
+      "Cauvery_Delta": 0.738,
+      "Chennai_Ennore": 0.597,
+      "Coimbatore_Tiruppur": 0.677,
+      "Ranipet_Vellore": 0.687,
+      "Salem_Dharmapuri": 0.766
+    },
+    "clay_pct": {
+      "Cauvery_Delta": 26.14,
+      "Chennai_Ennore": 28.696,
+      "Coimbatore_Tiruppur": 29.262,
+      "Ranipet_Vellore": 27.17,
+      "Salem_Dharmapuri": 25.459
+    },
+    "silt_pct": {
+      "Cauvery_Delta": 20.372,
+      "Chennai_Ennore": 22.058,
+      "Coimbatore_Tiruppur": 17.998,
+      "Ranipet_Vellore": 19.829,
+      "Salem_Dharmapuri": 24.563
+    },
+    "sand_pct": {
+      "Cauvery_Delta": 53.488,
+      "Chennai_Ennore": 49.247,
+      "Coimbatore_Tiruppur": 52.74,
+      "Ranipet_Vellore": 53.001,
+      "Salem_Dharmapuri": 49.979
+    }
+  },
+  "extremes_3iqr": {
+    "lead_mg_kg": {
+      "fence_3iqr": 119.125,
+      "count": 7,
+      "samples": [
+        {
+          "sample_id": "TN_SOIL_0415",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Agricultural",
+          "soil_ph": 8.95,
+          "soc_pct": 1.038,
+          "lead_mg_kg": 171.57
+        },
+        {
+          "sample_id": "TN_SOIL_0419",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Agricultural",
+          "soil_ph": 5.93,
+          "soc_pct": 0.509,
+          "lead_mg_kg": 148.59
+        },
+        {
+          "sample_id": "TN_SOIL_0389",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Agricultural",
+          "soil_ph": 7.1,
+          "soc_pct": 0.955,
+          "lead_mg_kg": 139.52
+        },
+        {
+          "sample_id": "TN_SOIL_0430",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Urban/Peri-Urban",
+          "soil_ph": 5.69,
+          "soc_pct": 0.484,
+          "lead_mg_kg": 127.34
+        },
+        {
+          "sample_id": "TN_SOIL_0401",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Industrial-Adjacent",
+          "soil_ph": 7.44,
+          "soc_pct": 0.15,
+          "lead_mg_kg": 123.17
+        },
+        {
+          "sample_id": "TN_SOIL_0408",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Agricultural",
+          "soil_ph": 7.76,
+          "soc_pct": 0.754,
+          "lead_mg_kg": 119.6
+        },
+        {
+          "sample_id": "TN_SOIL_0433",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Agricultural",
+          "soil_ph": 7.77,
+          "soc_pct": 1.234,
+          "lead_mg_kg": 119.52
+        }
+      ]
+    },
+    "cadmium_mg_kg": {
+      "fence_3iqr": 2.599,
+      "count": 6,
+      "samples": [
+        {
+          "sample_id": "TN_SOIL_0154",
+          "region_cluster": "Ranipet_Vellore",
+          "land_use": "Agricultural",
+          "soil_ph": 7.32,
+          "soc_pct": 0.322,
+          "cadmium_mg_kg": 4.43
+        },
+        {
+          "sample_id": "TN_SOIL_0158",
+          "region_cluster": "Ranipet_Vellore",
+          "land_use": "Urban/Peri-Urban",
+          "soil_ph": 6.8,
+          "soc_pct": 0.526,
+          "cadmium_mg_kg": 3.698
+        },
+        {
+          "sample_id": "TN_SOIL_0420",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Urban/Peri-Urban",
+          "soil_ph": 6.14,
+          "soc_pct": 0.589,
+          "cadmium_mg_kg": 3.096
+        },
+        {
+          "sample_id": "TN_SOIL_0174",
+          "region_cluster": "Ranipet_Vellore",
+          "land_use": "Agricultural",
+          "soil_ph": 6.75,
+          "soc_pct": 0.388,
+          "cadmium_mg_kg": 2.965
+        },
+        {
+          "sample_id": "TN_SOIL_0385",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Vegetation/Fallow",
+          "soil_ph": 7.26,
+          "soc_pct": 1.139,
+          "cadmium_mg_kg": 2.87
+        },
+        {
+          "sample_id": "TN_SOIL_0142",
+          "region_cluster": "Ranipet_Vellore",
+          "land_use": "Urban/Peri-Urban",
+          "soil_ph": 7.68,
+          "soc_pct": 0.15,
+          "cadmium_mg_kg": 2.622
+        }
+      ]
+    },
+    "chromium_mg_kg": {
+      "fence_3iqr": 490.115,
+      "count": 1,
+      "samples": [
+        {
+          "sample_id": "TN_SOIL_0142",
+          "region_cluster": "Ranipet_Vellore",
+          "land_use": "Urban/Peri-Urban",
+          "soil_ph": 7.68,
+          "soc_pct": 0.15,
+          "chromium_mg_kg": 896.82
+        }
+      ]
+    },
+    "nickel_mg_kg": {
+      "fence_3iqr": 156.15,
+      "count": 6,
+      "samples": [
+        {
+          "sample_id": "TN_SOIL_0330",
+          "region_cluster": "Salem_Dharmapuri",
+          "land_use": "Agricultural",
+          "soil_ph": 5.64,
+          "soc_pct": 1.214,
+          "nickel_mg_kg": 255.27
+        },
+        {
+          "sample_id": "TN_SOIL_0357",
+          "region_cluster": "Salem_Dharmapuri",
+          "land_use": "Agricultural",
+          "soil_ph": 9.2,
+          "soc_pct": 1.237,
+          "nickel_mg_kg": 187.63
+        },
+        {
+          "sample_id": "TN_SOIL_0320",
+          "region_cluster": "Salem_Dharmapuri",
+          "land_use": "Industrial-Adjacent",
+          "soil_ph": 7.85,
+          "soc_pct": 0.299,
+          "nickel_mg_kg": 175.87
+        },
+        {
+          "sample_id": "TN_SOIL_0337",
+          "region_cluster": "Salem_Dharmapuri",
+          "land_use": "Agricultural",
+          "soil_ph": 6.85,
+          "soc_pct": 0.428,
+          "nickel_mg_kg": 175.26
+        },
+        {
+          "sample_id": "TN_SOIL_0366",
+          "region_cluster": "Salem_Dharmapuri",
+          "land_use": "Agricultural",
+          "soil_ph": 7.42,
+          "soc_pct": 1.77,
+          "nickel_mg_kg": 167.96
+        },
+        {
+          "sample_id": "TN_SOIL_0445",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Vegetation/Fallow",
+          "soil_ph": 8.0,
+          "soc_pct": 0.784,
+          "nickel_mg_kg": 160.09
+        }
+      ]
+    },
+    "zinc_mg_kg": {
+      "fence_3iqr": 281.065,
+      "count": 3,
+      "samples": [
+        {
+          "sample_id": "TN_SOIL_0100",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "land_use": "Urban/Peri-Urban",
+          "soil_ph": 8.19,
+          "soc_pct": 0.15,
+          "zinc_mg_kg": 492.45
+        },
+        {
+          "sample_id": "TN_SOIL_0023",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "land_use": "Industrial-Adjacent",
+          "soil_ph": 8.04,
+          "soc_pct": 0.608,
+          "zinc_mg_kg": 350.95
+        },
+        {
+          "sample_id": "TN_SOIL_0015",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "land_use": "Vegetation/Fallow",
+          "soil_ph": 7.78,
+          "soc_pct": 0.395,
+          "zinc_mg_kg": 285.38
+        }
+      ]
+    },
+    "copper_mg_kg": {
+      "fence_3iqr": 140.06,
+      "count": 3,
+      "samples": [
+        {
+          "sample_id": "TN_SOIL_0016",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "land_use": "Agricultural",
+          "soil_ph": 6.82,
+          "soc_pct": 0.299,
+          "copper_mg_kg": 159.73
+        },
+        {
+          "sample_id": "TN_SOIL_0053",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "land_use": "Agricultural",
+          "soil_ph": 6.88,
+          "soc_pct": 0.32,
+          "copper_mg_kg": 146.75
+        },
+        {
+          "sample_id": "TN_SOIL_0064",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "land_use": "Urban/Peri-Urban",
+          "soil_ph": 7.3,
+          "soc_pct": 0.232,
+          "copper_mg_kg": 146.73
+        }
+      ]
+    },
+    "arsenic_mg_kg": {
+      "fence_3iqr": 14.74,
+      "count": 5,
+      "samples": [
+        {
+          "sample_id": "TN_SOIL_0090",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "land_use": "Agricultural",
+          "soil_ph": 8.2,
+          "soc_pct": 0.542,
+          "arsenic_mg_kg": 16.53
+        },
+        {
+          "sample_id": "TN_SOIL_0076",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "land_use": "Vegetation/Fallow",
+          "soil_ph": 7.65,
+          "soc_pct": 0.438,
+          "arsenic_mg_kg": 16.35
+        },
+        {
+          "sample_id": "TN_SOIL_0424",
+          "region_cluster": "Chennai_Ennore",
+          "land_use": "Industrial-Adjacent",
+          "soil_ph": 6.97,
+          "soc_pct": 0.376,
+          "arsenic_mg_kg": 16.19
+        },
+        {
+          "sample_id": "TN_SOIL_0218",
+          "region_cluster": "Cauvery_Delta",
+          "land_use": "Agricultural",
+          "soil_ph": 5.82,
+          "soc_pct": 0.908,
+          "arsenic_mg_kg": 15.8
+        },
+        {
+          "sample_id": "TN_SOIL_0060",
+          "region_cluster": "Coimbatore_Tiruppur",
+          "land_use": "Agricultural",
+          "soil_ph": 8.73,
+          "soc_pct": 0.15,
+          "arsenic_mg_kg": 15.49
+        }
+      ]
+    }
+  },
+  "metal_pearson": {
+    "lead_mg_kg": {
+      "lead_mg_kg": 1.0,
+      "cadmium_mg_kg": 0.2138,
+      "chromium_mg_kg": -0.0424,
+      "nickel_mg_kg": 0.1544,
+      "zinc_mg_kg": -0.2469,
+      "copper_mg_kg": -0.2695,
+      "arsenic_mg_kg": 0.0159
+    },
+    "cadmium_mg_kg": {
+      "lead_mg_kg": 0.2138,
+      "cadmium_mg_kg": 1.0,
+      "chromium_mg_kg": 0.1636,
+      "nickel_mg_kg": -0.0853,
+      "zinc_mg_kg": -0.2075,
+      "copper_mg_kg": -0.1701,
+      "arsenic_mg_kg": -0.002
+    },
+    "chromium_mg_kg": {
+      "lead_mg_kg": -0.0424,
+      "cadmium_mg_kg": 0.1636,
+      "chromium_mg_kg": 1.0,
+      "nickel_mg_kg": -0.1743,
+      "zinc_mg_kg": 0.0569,
+      "copper_mg_kg": 0.0398,
+      "arsenic_mg_kg": 0.0797
+    },
+    "nickel_mg_kg": {
+      "lead_mg_kg": 0.1544,
+      "cadmium_mg_kg": -0.0853,
+      "chromium_mg_kg": -0.1743,
+      "nickel_mg_kg": 1.0,
+      "zinc_mg_kg": -0.1932,
+      "copper_mg_kg": -0.1767,
+      "arsenic_mg_kg": -0.0088
+    },
+    "zinc_mg_kg": {
+      "lead_mg_kg": -0.2469,
+      "cadmium_mg_kg": -0.2075,
+      "chromium_mg_kg": 0.0569,
+      "nickel_mg_kg": -0.1932,
+      "zinc_mg_kg": 1.0,
+      "copper_mg_kg": 0.369,
+      "arsenic_mg_kg": 0.0071
+    },
+    "copper_mg_kg": {
+      "lead_mg_kg": -0.2695,
+      "cadmium_mg_kg": -0.1701,
+      "chromium_mg_kg": 0.0398,
+      "nickel_mg_kg": -0.1767,
+      "zinc_mg_kg": 0.369,
+      "copper_mg_kg": 1.0,
+      "arsenic_mg_kg": 0.057
+    },
+    "arsenic_mg_kg": {
+      "lead_mg_kg": 0.0159,
+      "cadmium_mg_kg": -0.002,
+      "chromium_mg_kg": 0.0797,
+      "nickel_mg_kg": -0.0088,
+      "zinc_mg_kg": 0.0071,
+      "copper_mg_kg": 0.057,
+      "arsenic_mg_kg": 1.0
+    }
+  },
+  "metal_spearman": {
+    "lead_mg_kg": {
+      "lead_mg_kg": 1.0,
+      "cadmium_mg_kg": 0.2356,
+      "chromium_mg_kg": -0.0146,
+      "nickel_mg_kg": 0.1826,
+      "zinc_mg_kg": -0.3349,
+      "copper_mg_kg": -0.3065,
+      "arsenic_mg_kg": -0.0151
+    },
+    "cadmium_mg_kg": {
+      "lead_mg_kg": 0.2356,
+      "cadmium_mg_kg": 1.0,
+      "chromium_mg_kg": 0.0158,
+      "nickel_mg_kg": -0.0926,
+      "zinc_mg_kg": -0.2088,
+      "copper_mg_kg": -0.1585,
+      "arsenic_mg_kg": -0.0278
+    },
+    "chromium_mg_kg": {
+      "lead_mg_kg": -0.0146,
+      "cadmium_mg_kg": 0.0158,
+      "chromium_mg_kg": 1.0,
+      "nickel_mg_kg": -0.2131,
+      "zinc_mg_kg": 0.0888,
+      "copper_mg_kg": 0.0722,
+      "arsenic_mg_kg": 0.1048
+    },
+    "nickel_mg_kg": {
+      "lead_mg_kg": 0.1826,
+      "cadmium_mg_kg": -0.0926,
+      "chromium_mg_kg": -0.2131,
+      "nickel_mg_kg": 1.0,
+      "zinc_mg_kg": -0.1807,
+      "copper_mg_kg": -0.1935,
+      "arsenic_mg_kg": -0.0309
+    },
+    "zinc_mg_kg": {
+      "lead_mg_kg": -0.3349,
+      "cadmium_mg_kg": -0.2088,
+      "chromium_mg_kg": 0.0888,
+      "nickel_mg_kg": -0.1807,
+      "zinc_mg_kg": 1.0,
+      "copper_mg_kg": 0.3404,
+      "arsenic_mg_kg": 0.0542
+    },
+    "copper_mg_kg": {
+      "lead_mg_kg": -0.3065,
+      "cadmium_mg_kg": -0.1585,
+      "chromium_mg_kg": 0.0722,
+      "nickel_mg_kg": -0.1935,
+      "zinc_mg_kg": 0.3404,
+      "copper_mg_kg": 1.0,
+      "arsenic_mg_kg": 0.0278
+    },
+    "arsenic_mg_kg": {
+      "lead_mg_kg": -0.0151,
+      "cadmium_mg_kg": -0.0278,
+      "chromium_mg_kg": 0.1048,
+      "nickel_mg_kg": -0.0309,
+      "zinc_mg_kg": 0.0542,
+      "copper_mg_kg": 0.0278,
+      "arsenic_mg_kg": 1.0
+    }
+  },
+  "metal_within_region_spearman": {
+    "lead_mg_kg": {
+      "lead_mg_kg": 1.0,
+      "cadmium_mg_kg": -0.0532,
+      "chromium_mg_kg": -0.0694,
+      "nickel_mg_kg": -0.0322,
+      "zinc_mg_kg": -0.0443,
+      "copper_mg_kg": -0.0093,
+      "arsenic_mg_kg": 0.047
+    },
+    "cadmium_mg_kg": {
+      "lead_mg_kg": -0.0532,
+      "cadmium_mg_kg": 1.0,
+      "chromium_mg_kg": 0.0749,
+      "nickel_mg_kg": 0.0333,
+      "zinc_mg_kg": -0.0153,
+      "copper_mg_kg": 0.0942,
+      "arsenic_mg_kg": 0.0862
+    },
+    "chromium_mg_kg": {
+      "lead_mg_kg": -0.0694,
+      "cadmium_mg_kg": 0.0749,
+      "chromium_mg_kg": 1.0,
+      "nickel_mg_kg": 0.0041,
+      "zinc_mg_kg": 0.0099,
+      "copper_mg_kg": -0.0535,
+      "arsenic_mg_kg": 0.0998
+    },
+    "nickel_mg_kg": {
+      "lead_mg_kg": -0.0322,
+      "cadmium_mg_kg": 0.0333,
+      "chromium_mg_kg": 0.0041,
+      "nickel_mg_kg": 1.0,
+      "zinc_mg_kg": 0.0558,
+      "copper_mg_kg": 0.1142,
+      "arsenic_mg_kg": -0.1037
+    },
+    "zinc_mg_kg": {
+      "lead_mg_kg": -0.0443,
+      "cadmium_mg_kg": -0.0153,
+      "chromium_mg_kg": 0.0099,
+      "nickel_mg_kg": 0.0558,
+      "zinc_mg_kg": 1.0,
+      "copper_mg_kg": -0.0248,
+      "arsenic_mg_kg": -0.0001
+    },
+    "copper_mg_kg": {
+      "lead_mg_kg": -0.0093,
+      "cadmium_mg_kg": 0.0942,
+      "chromium_mg_kg": -0.0535,
+      "nickel_mg_kg": 0.1142,
+      "zinc_mg_kg": -0.0248,
+      "copper_mg_kg": 1.0,
+      "arsenic_mg_kg": -0.0283
+    },
+    "arsenic_mg_kg": {
+      "lead_mg_kg": 0.047,
+      "cadmium_mg_kg": 0.0862,
+      "chromium_mg_kg": 0.0998,
+      "nickel_mg_kg": -0.1037,
+      "zinc_mg_kg": -0.0001,
+      "copper_mg_kg": -0.0283,
+      "arsenic_mg_kg": 1.0
+    }
+  },
+  "soil_vs_metal_correlations": {
+    "global_spearman": {
+      "lead_mg_kg": {
+        "soil_ph": 0.025,
+        "soil_ec_dSm": 0.0176,
+        "soc_pct": -0.0149,
+        "clay_pct": -0.0144,
+        "silt_pct": 0.0386,
+        "sand_pct": -0.0424
+      },
+      "cadmium_mg_kg": {
+        "soil_ph": 0.001,
+        "soil_ec_dSm": 0.0722,
+        "soc_pct": 0.0127,
+        "clay_pct": -0.0492,
+        "silt_pct": 0.0499,
+        "sand_pct": -0.0154
+      },
+      "chromium_mg_kg": {
+        "soil_ph": -0.0219,
+        "soil_ec_dSm": 0.0624,
+        "soc_pct": 0.0639,
+        "clay_pct": 0.0645,
+        "silt_pct": -0.1061,
+        "sand_pct": 0.089
+      },
+      "nickel_mg_kg": {
+        "soil_ph": 0.0716,
+        "soil_ec_dSm": -0.0956,
+        "soc_pct": 0.1518,
+        "clay_pct": 0.0286,
+        "silt_pct": 0.0245,
+        "sand_pct": -0.0567
+      },
+      "zinc_mg_kg": {
+        "soil_ph": -0.0038,
+        "soil_ec_dSm": 0.0147,
+        "soc_pct": 0.1147,
+        "clay_pct": 0.0552,
+        "silt_pct": -0.0353,
+        "sand_pct": -0.0218
+      },
+      "copper_mg_kg": {
+        "soil_ph": -0.0194,
+        "soil_ec_dSm": 0.0051,
+        "soc_pct": 0.1675,
+        "clay_pct": 0.1634,
+        "silt_pct": -0.1559,
+        "sand_pct": 0.0498
+      },
+      "arsenic_mg_kg": {
+        "soil_ph": 0.0301,
+        "soil_ec_dSm": 0.0443,
+        "soc_pct": -0.0447,
+        "clay_pct": -0.0069,
+        "silt_pct": -0.0233,
+        "sand_pct": 0.0123
+      }
+    },
+    "within_region_mean_spearman": {
+      "lead_mg_kg": {
+        "soil_ph": -0.0562,
+        "soil_ec_dSm": 0.0718,
+        "soc_pct": 0.042,
+        "clay_pct": -0.0689,
+        "silt_pct": 0.0165,
+        "sand_pct": 0.0225
+      },
+      "cadmium_mg_kg": {
+        "soil_ph": 0.0103,
+        "soil_ec_dSm": 0.0641,
+        "soc_pct": 0.011,
+        "clay_pct": -0.0171,
+        "silt_pct": 0.0583,
+        "sand_pct": -0.0467
+      },
+      "chromium_mg_kg": {
+        "soil_ph": -0.0857,
+        "soil_ec_dSm": 0.0975,
+        "soc_pct": 0.1087,
+        "clay_pct": 0.0503,
+        "silt_pct": -0.108,
+        "sand_pct": 0.083
+      },
+      "nickel_mg_kg": {
+        "soil_ph": 0.0302,
+        "soil_ec_dSm": -0.093,
+        "soc_pct": 0.2611,
+        "clay_pct": 0.1076,
+        "silt_pct": -0.0983,
+        "sand_pct": 0.0441
+      },
+      "zinc_mg_kg": {
+        "soil_ph": 0.0351,
+        "soil_ec_dSm": 0.0086,
+        "soc_pct": 0.1195,
+        "clay_pct": 0.0241,
+        "silt_pct": 0.0243,
+        "sand_pct": -0.0687
+      },
+      "copper_mg_kg": {
+        "soil_ph": 0.0028,
+        "soil_ec_dSm": -0.0128,
+        "soc_pct": 0.2124,
+        "clay_pct": 0.0983,
+        "silt_pct": -0.1111,
+        "sand_pct": 0.0399
+      },
+      "arsenic_mg_kg": {
+        "soil_ph": 0.0215,
+        "soil_ec_dSm": 0.0559,
+        "soc_pct": -0.0428,
+        "clay_pct": -0.0279,
+        "silt_pct": -0.0089,
+        "sand_pct": 0.0075
+      }
+    },
+    "top_pairs": [
+      {
+        "feature": "soc_pct",
+        "metal": "copper_mg_kg",
+        "global_rho": 0.1675,
+        "within_region_rho": 0.2124
+      },
+      {
+        "feature": "clay_pct",
+        "metal": "copper_mg_kg",
+        "global_rho": 0.1634,
+        "within_region_rho": 0.0983
+      },
+      {
+        "feature": "silt_pct",
+        "metal": "copper_mg_kg",
+        "global_rho": -0.1559,
+        "within_region_rho": -0.1111
+      },
+      {
+        "feature": "soc_pct",
+        "metal": "nickel_mg_kg",
+        "global_rho": 0.1518,
+        "within_region_rho": 0.2611
+      },
+      {
+        "feature": "soc_pct",
+        "metal": "zinc_mg_kg",
+        "global_rho": 0.1147,
+        "within_region_rho": 0.1195
+      },
+      {
+        "feature": "silt_pct",
+        "metal": "chromium_mg_kg",
+        "global_rho": -0.1061,
+        "within_region_rho": -0.108
+      },
+      {
+        "feature": "soil_ec_dSm",
+        "metal": "nickel_mg_kg",
+        "global_rho": -0.0956,
+        "within_region_rho": -0.093
+      },
+      {
+        "feature": "sand_pct",
+        "metal": "chromium_mg_kg",
+        "global_rho": 0.089,
+        "within_region_rho": 0.083
+      },
+      {
+        "feature": "soil_ec_dSm",
+        "metal": "cadmium_mg_kg",
+        "global_rho": 0.0722,
+        "within_region_rho": 0.0641
+      },
+      {
+        "feature": "soil_ph",
+        "metal": "nickel_mg_kg",
+        "global_rho": 0.0716,
+        "within_region_rho": 0.0302
+      },
+      {
+        "feature": "clay_pct",
+        "metal": "chromium_mg_kg",
+        "global_rho": 0.0645,
+        "within_region_rho": 0.0503
+      },
+      {
+        "feature": "soc_pct",
+        "metal": "chromium_mg_kg",
+        "global_rho": 0.0639,
+        "within_region_rho": 0.1087
+      }
+    ]
+  },
+  "kruskal_wallis_targets": {
+    "region_cluster": {
+      "lead_mg_kg": {
+        "H": 223.46,
+        "p": 3.3809197096640024e-47,
+        "eta2_H": 0.4921
+      },
+      "cadmium_mg_kg": {
+        "H": 155.55,
+        "p": 1.3141753718781582e-32,
+        "eta2_H": 0.3398
+      },
+      "chromium_mg_kg": {
+        "H": 265.47,
+        "p": 3.017909917161971e-56,
+        "eta2_H": 0.5863
+      },
+      "nickel_mg_kg": {
+        "H": 213.09,
+        "p": 5.736648866100211e-45,
+        "eta2_H": 0.4688
+      },
+      "zinc_mg_kg": {
+        "H": 144.51,
+        "p": 3.056247303914391e-30,
+        "eta2_H": 0.315
+      },
+      "copper_mg_kg": {
+        "H": 168.63,
+        "p": 2.0592700849290272e-35,
+        "eta2_H": 0.3691
+      },
+      "arsenic_mg_kg": {
+        "H": 15.27,
+        "p": 0.0041783609451271795,
+        "eta2_H": 0.0261
+      }
+    },
+    "land_use": {
+      "lead_mg_kg": {
+        "H": 1.84,
+        "p": 0.6062703602912962,
+        "eta2_H": 0.0
+      },
+      "cadmium_mg_kg": {
+        "H": 7.31,
+        "p": 0.0625084760792785,
+        "eta2_H": 0.0097
+      },
+      "chromium_mg_kg": {
+        "H": 3.13,
+        "p": 0.3718011441589645,
+        "eta2_H": 0.0003
+      },
+      "nickel_mg_kg": {
+        "H": 2.03,
+        "p": 0.5668274158662034,
+        "eta2_H": 0.0
+      },
+      "zinc_mg_kg": {
+        "H": 0.46,
+        "p": 0.9273174317505194,
+        "eta2_H": 0.0
+      },
+      "copper_mg_kg": {
+        "H": 1.76,
+        "p": 0.6236674297582074,
+        "eta2_H": 0.0
+      },
+      "arsenic_mg_kg": {
+        "H": 2.23,
+        "p": 0.5265400157447468,
+        "eta2_H": 0.0
+      }
+    },
+    "region_x_land_use_chi2": {
+      "chi2": 13.48,
+      "p": 0.3352
+    },
+    "sampling_year": {
+      "lead_mg_kg": {
+        "H": 1.5,
+        "p": 0.6832320725336489,
+        "eta2_H": 0.0
+      },
+      "cadmium_mg_kg": {
+        "H": 1.06,
+        "p": 0.7859169253222479,
+        "eta2_H": 0.0
+      },
+      "chromium_mg_kg": {
+        "H": 3.42,
+        "p": 0.330883938833763,
+        "eta2_H": 0.0009
+      },
+      "nickel_mg_kg": {
+        "H": 3.52,
+        "p": 0.3180483381080412,
+        "eta2_H": 0.0012
+      },
+      "zinc_mg_kg": {
+        "H": 1.99,
+        "p": 0.5740364584831166,
+        "eta2_H": 0.0
+      },
+      "copper_mg_kg": {
+        "H": 0.99,
+        "p": 0.804459005982554,
+        "eta2_H": 0.0
+      },
+      "arsenic_mg_kg": {
+        "H": 2.78,
+        "p": 0.4262559168586425,
+        "eta2_H": 0.0
+      }
+    }
+  },
+  "morans_i": {
+    "soil_ph": {
+      "morans_i": -0.0047,
+      "expected_i": -0.0022,
+      "z_score_perm": -0.13,
+      "p_value_perm": 0.913,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "soil_ec_dSm": {
+      "morans_i": -0.0233,
+      "expected_i": -0.0023,
+      "z_score_perm": -0.97,
+      "p_value_perm": 0.337,
+      "k_neighbors": 8,
+      "n": 445
+    },
+    "soc_pct": {
+      "morans_i": -0.0201,
+      "expected_i": -0.0022,
+      "z_score_perm": -0.78,
+      "p_value_perm": 0.414,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "clay_pct": {
+      "morans_i": -0.0006,
+      "expected_i": -0.0022,
+      "z_score_perm": 0.07,
+      "p_value_perm": 0.952,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "silt_pct": {
+      "morans_i": 0.0097,
+      "expected_i": -0.0022,
+      "z_score_perm": 0.49,
+      "p_value_perm": 0.576,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "sand_pct": {
+      "morans_i": 0.0156,
+      "expected_i": -0.0022,
+      "z_score_perm": 0.77,
+      "p_value_perm": 0.413,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "lead_mg_kg": {
+      "morans_i": 0.5043,
+      "expected_i": -0.0022,
+      "z_score_perm": 23.27,
+      "p_value_perm": 0.001,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "cadmium_mg_kg": {
+      "morans_i": 0.293,
+      "expected_i": -0.0022,
+      "z_score_perm": 13.65,
+      "p_value_perm": 0.001,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "chromium_mg_kg": {
+      "morans_i": 0.341,
+      "expected_i": -0.0022,
+      "z_score_perm": 16.0,
+      "p_value_perm": 0.001,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "nickel_mg_kg": {
+      "morans_i": 0.429,
+      "expected_i": -0.0022,
+      "z_score_perm": 19.88,
+      "p_value_perm": 0.001,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "zinc_mg_kg": {
+      "morans_i": 0.2669,
+      "expected_i": -0.0022,
+      "z_score_perm": 12.66,
+      "p_value_perm": 0.001,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "copper_mg_kg": {
+      "morans_i": 0.2972,
+      "expected_i": -0.0022,
+      "z_score_perm": 13.42,
+      "p_value_perm": 0.001,
+      "k_neighbors": 8,
+      "n": 451
+    },
+    "arsenic_mg_kg": {
+      "morans_i": 0.0105,
+      "expected_i": -0.0023,
+      "z_score_perm": 0.6,
+      "p_value_perm": 0.551,
+      "k_neighbors": 8,
+      "n": 437
+    }
+  },
+  "top_numerical_correlations": [
+    {
+      "var1": "silt_pct",
+      "var2": "sand_pct",
+      "pearson_r": -0.7167,
+      "spearman_rho": -0.7028
+    },
+    {
+      "var1": "latitude",
+      "var2": "lead_mg_kg",
+      "pearson_r": 0.6457,
+      "spearman_rho": 0.6157
+    },
+    {
+      "var1": "clay_pct",
+      "var2": "silt_pct",
+      "pearson_r": -0.5925,
+      "spearman_rho": -0.5956
+    },
+    {
+      "var1": "longitude",
+      "var2": "lead_mg_kg",
+      "pearson_r": 0.5276,
+      "spearman_rho": 0.5179
+    },
+    {
+      "var1": "latitude",
+      "var2": "longitude",
+      "pearson_r": 0.5839,
+      "spearman_rho": 0.5107
+    },
+    {
+      "var1": "longitude",
+      "var2": "cadmium_mg_kg",
+      "pearson_r": 0.3919,
+      "spearman_rho": 0.4826
+    },
+    {
+      "var1": "longitude",
+      "var2": "copper_mg_kg",
+      "pearson_r": -0.4848,
+      "spearman_rho": -0.4468
+    },
+    {
+      "var1": "longitude",
+      "var2": "zinc_mg_kg",
+      "pearson_r": -0.4427,
+      "spearman_rho": -0.4184
+    },
+    {
+      "var1": "latitude",
+      "var2": "zinc_mg_kg",
+      "pearson_r": -0.3474,
+      "spearman_rho": -0.3756
+    },
+    {
+      "var1": "latitude",
+      "var2": "copper_mg_kg",
+      "pearson_r": -0.3592,
+      "spearman_rho": -0.3577
+    },
+    {
+      "var1": "zinc_mg_kg",
+      "var2": "copper_mg_kg",
+      "pearson_r": 0.369,
+      "spearman_rho": 0.3404
+    },
+    {
+      "var1": "lead_mg_kg",
+      "var2": "zinc_mg_kg",
+      "pearson_r": -0.2469,
+      "spearman_rho": -0.3349
+    },
+    {
+      "var1": "lead_mg_kg",
+      "var2": "copper_mg_kg",
+      "pearson_r": -0.2695,
+      "spearman_rho": -0.3065
+    },
+    {
+      "var1": "latitude",
+      "var2": "nickel_mg_kg",
+      "pearson_r": 0.1861,
+      "spearman_rho": 0.2892
+    },
+    {
+      "var1": "latitude",
+      "var2": "cadmium_mg_kg",
+      "pearson_r": 0.3547,
+      "spearman_rho": 0.2853
+    },
+    {
+      "var1": "longitude",
+      "var2": "chromium_mg_kg",
+      "pearson_r": -0.184,
+      "spearman_rho": -0.2765
+    },
+    {
+      "var1": "lead_mg_kg",
+      "var2": "cadmium_mg_kg",
+      "pearson_r": 0.2138,
+      "spearman_rho": 0.2356
+    },
+    {
+      "var1": "latitude",
+      "var2": "chromium_mg_kg",
+      "pearson_r": 0.2225,
+      "spearman_rho": 0.219
+    },
+    {
+      "var1": "chromium_mg_kg",
+      "var2": "nickel_mg_kg",
+      "pearson_r": -0.1743,
+      "spearman_rho": -0.2131
+    },
+    {
+      "var1": "cadmium_mg_kg",
+      "var2": "zinc_mg_kg",
+      "pearson_r": -0.2075,
+      "spearman_rho": -0.2088
+    },
+    {
+      "var1": "nickel_mg_kg",
+      "var2": "copper_mg_kg",
+      "pearson_r": -0.1767,
+      "spearman_rho": -0.1935
+    },
+    {
+      "var1": "lead_mg_kg",
+      "var2": "nickel_mg_kg",
+      "pearson_r": 0.1544,
+      "spearman_rho": 0.1826
+    },
+    {
+      "var1": "nickel_mg_kg",
+      "var2": "zinc_mg_kg",
+      "pearson_r": -0.1932,
+      "spearman_rho": -0.1807
+    },
+    {
+      "var1": "soc_pct",
+      "var2": "copper_mg_kg",
+      "pearson_r": 0.12,
+      "spearman_rho": 0.1675
+    },
+    {
+      "var1": "clay_pct",
+      "var2": "copper_mg_kg",
+      "pearson_r": 0.204,
+      "spearman_rho": 0.1634
+    }
+  ]
+}

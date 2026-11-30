@@ -1,0 +1,143 @@
+{
+  "project": "Machine Learning for Heavy Metal Soil Contamination Prediction",
+  "stage": "Stage 4: Finalized Machine Learning Prediction Task",
+  "source_cleaned_dataset": "data/processed/cleaned_soil_dataset.csv",
+  "dataset_dimensions": {
+    "rows": 448,
+    "columns": 19
+  },
+  "primary_task_type": "multiple_independent_continuous_regression",
+  "secondary_benchmark_task": "multi_output_continuous_regression",
+  "classification_as_primary_ml_target": false,
+  "target_variables": [
+    {
+      "column": "lead_mg_kg",
+      "symbol": "Pb",
+      "unit": "mg/kg",
+      "valid_n": 448,
+      "missing_n": 0
+    },
+    {
+      "column": "cadmium_mg_kg",
+      "symbol": "Cd",
+      "unit": "mg/kg",
+      "valid_n": 448,
+      "missing_n": 0
+    },
+    {
+      "column": "chromium_mg_kg",
+      "symbol": "Cr",
+      "unit": "mg/kg",
+      "valid_n": 448,
+      "missing_n": 0
+    },
+    {
+      "column": "nickel_mg_kg",
+      "symbol": "Ni",
+      "unit": "mg/kg",
+      "valid_n": 448,
+      "missing_n": 0
+    },
+    {
+      "column": "zinc_mg_kg",
+      "symbol": "Zn",
+      "unit": "mg/kg",
+      "valid_n": 448,
+      "missing_n": 0
+    },
+    {
+      "column": "copper_mg_kg",
+      "symbol": "Cu",
+      "unit": "mg/kg",
+      "valid_n": 448,
+      "missing_n": 0
+    },
+    {
+      "column": "arsenic_mg_kg",
+      "symbol": "As",
+      "unit": "mg/kg",
+      "valid_n": 434,
+      "missing_n": 14,
+      "missing_target_policy": "Never impute ground-truth target values; exclude missing-target rows specifically for Arsenic training and evaluation within the master split."
+    }
+  ],
+  "feature_sets": {
+    "F_full_primary": {
+      "description": "Primary within-region prediction feature set combining intrinsic soil physicochemical properties, land use, and spatial context (excludes sample_id, sampling_year, and all targets).",
+      "numerical": [
+        "soil_ph",
+        "soil_ec_dSm",
+        "soc_pct",
+        "clay_pct",
+        "silt_pct",
+        "sand_pct",
+        "latitude",
+        "longitude"
+      ],
+      "categorical": [
+        "land_use",
+        "region_cluster"
+      ]
+    },
+    "F_soil_region_ablation": {
+      "description": "Soil properties + land_use + region_cluster (omits raw lat/lon to test whether coordinates add signal beyond regional cluster).",
+      "numerical": [
+        "soil_ph",
+        "soil_ec_dSm",
+        "soc_pct",
+        "clay_pct",
+        "silt_pct",
+        "sand_pct"
+      ],
+      "categorical": [
+        "land_use",
+        "region_cluster"
+      ]
+    },
+    "F_soil_only_ablation": {
+      "description": "Intrinsic soil physicochemical properties + land_use only (no spatial identifiers; evaluates pure soil-chemistry predictability and out-of-region transferability).",
+      "numerical": [
+        "soil_ph",
+        "soil_ec_dSm",
+        "soc_pct",
+        "clay_pct",
+        "silt_pct",
+        "sand_pct"
+      ],
+      "categorical": [
+        "land_use"
+      ]
+    }
+  },
+  "excluded_columns": {
+    "identifier_leakage": [
+      "sample_id"
+    ],
+    "excluded_temporal_stationary": [
+      "sampling_year"
+    ],
+    "removed_in_stage3_zero_variance": [
+      "soil_depth_cm",
+      "analytical_method",
+      "qc_status"
+    ],
+    "cross_target_leakage_rule": "When predicting any target metal y_k, all other 6 heavy metal columns are strictly excluded from X."
+  },
+  "compositional_collinearity_group": [
+    "clay_pct",
+    "silt_pct",
+    "sand_pct"
+  ],
+  "evaluation_metrics": {
+    "primary_original_scale_mg_kg": [
+      "RMSE",
+      "MAE",
+      "R2"
+    ],
+    "secondary_robust_and_rank": [
+      "MedAE",
+      "Spearman_rho"
+    ],
+    "target_transform_policy": "Optional log1p target transformation may be evaluated inside CV pipelines via TransformedTargetRegressor, with all metrics always reported on the original mg/kg scale after inverse transformation."
+  }
+}

@@ -1,0 +1,7 @@
+target,symbol,model_name,cv_rmse_mean,cv_rmse_std,cv_mae_mean,cv_mae_std,cv_r2_mean,cv_r2_std,cv_spearman_rho_mean,oof_rmse,oof_mae,oof_r2
+lead_mg_kg,Pb,RF_MultiOutput_6Metals_ScaledY,17.3449,2.0544,12.7159,1.0543,0.4943,0.0725,0.607,17.4536,12.7222,0.5027
+cadmium_mg_kg,Cd,RF_MultiOutput_6Metals_ScaledY,0.5278,0.1179,0.3645,0.0389,0.0698,0.2775,0.5314,0.5382,0.3646,0.141
+chromium_mg_kg,Cr,RF_MultiOutput_6Metals_ScaledY,79.9683,16.0086,50.4236,3.6821,0.2779,0.0647,0.705,81.2754,50.4355,0.2763
+nickel_mg_kg,Ni,RF_MultiOutput_6Metals_ScaledY,22.109,3.7005,15.6353,1.3101,0.5072,0.0417,0.5836,22.3624,15.6393,0.5004
+zinc_mg_kg,Zn,RF_MultiOutput_6Metals_ScaledY,48.2125,11.4515,34.8225,5.8368,0.2722,0.1102,0.4843,49.2248,34.7903,0.2676
+copper_mg_kg,Cu,RF_MultiOutput_6Metals_ScaledY,19.7513,2.3503,14.6957,0.9665,0.3096,0.1139,0.5694,19.8581,14.6918,0.3365

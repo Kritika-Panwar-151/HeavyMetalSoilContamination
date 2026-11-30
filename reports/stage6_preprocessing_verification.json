@@ -1,0 +1,223 @@
+{
+  "stage": "Stage 6: Leakage-Safe Preprocessing Verification",
+  "models_trained": 0,
+  "upstream_files_verified_unmodified": true,
+  "missing_values_observed": {
+    "X_dev_missing": {
+      "soil_ec_dSm": 4
+    },
+    "X_test_missing": {
+      "soil_ec_dSm": 2
+    }
+  },
+  "soil_ec_median_leakage_audit": {
+    "X_dev_median_used_for_fit": 0.589,
+    "full_dataset_median_NOT_used": 0.6095,
+    "X_test_median_NOT_used": 0.655
+  },
+  "guardrail_checks": {
+    "lead_mg_kg": "Blocked as expected: DATA LEAKAGE GUARDRAIL TRIGGERED: Forbidden column(s) found in X: ['lead_mg_kg']",
+    "arsenic_mg_kg": "Blocked as expected: DATA LEAKAGE GUARDRAIL TRIGGERED: Forbidden column(s) found in X: ['arsenic_mg_kg']",
+    "sample_id": "Blocked as expected: DATA LEAKAGE GUARDRAIL TRIGGERED: Forbidden column(s) found in X: ['sample_id']",
+    "sampling_year": "Blocked as expected: DATA LEAKAGE GUARDRAIL TRIGGERED: Forbidden column(s) found in X: ['sampling_year']"
+  },
+  "model_family_pipelines_F_full": {
+    "tree": {
+      "X_dev_transformed_shape": [
+        313,
+        17
+      ],
+      "X_test_transformed_shape": [
+        135,
+        17
+      ],
+      "n_output_features": 17,
+      "output_feature_names": [
+        "num_regular__soil_ph",
+        "num_regular__soil_ec_dSm",
+        "num_regular__soc_pct",
+        "num_regular__clay_pct",
+        "num_regular__silt_pct",
+        "num_regular__sand_pct",
+        "num_regular__latitude",
+        "num_regular__longitude",
+        "cat__land_use_Agricultural",
+        "cat__land_use_Industrial-Adjacent",
+        "cat__land_use_Urban/Peri-Urban",
+        "cat__land_use_Vegetation/Fallow",
+        "cat__region_cluster_Cauvery_Delta",
+        "cat__region_cluster_Chennai_Ennore",
+        "cat__region_cluster_Coimbatore_Tiruppur",
+        "cat__region_cluster_Ranipet_Vellore",
+        "cat__region_cluster_Salem_Dharmapuri"
+      ],
+      "learned_soil_ec_median_dev_only": 0.589,
+      "matches_dev_median_exactly": true,
+      "dev_nans": 0,
+      "test_nans": 0,
+      "rank_check": null
+    },
+    "linear_ols": {
+      "X_dev_transformed_shape": [
+        313,
+        14
+      ],
+      "X_test_transformed_shape": [
+        135,
+        14
+      ],
+      "n_output_features": 14,
+      "output_feature_names": [
+        "num_regular__soil_ph",
+        "num_regular__clay_pct",
+        "num_regular__silt_pct",
+        "num_regular__latitude",
+        "num_regular__longitude",
+        "num_skewed_log1p__soil_ec_dSm",
+        "num_skewed_log1p__soc_pct",
+        "cat__land_use_Industrial-Adjacent",
+        "cat__land_use_Urban/Peri-Urban",
+        "cat__land_use_Vegetation/Fallow",
+        "cat__region_cluster_Chennai_Ennore",
+        "cat__region_cluster_Coimbatore_Tiruppur",
+        "cat__region_cluster_Ranipet_Vellore",
+        "cat__region_cluster_Salem_Dharmapuri"
+      ],
+      "learned_soil_ec_median_dev_only": 0.589,
+      "matches_dev_median_exactly": true,
+      "dev_nans": 0,
+      "test_nans": 0,
+      "rank_check": {
+        "matrix_rank": 14,
+        "n_columns": 14,
+        "full_rank": true
+      }
+    },
+    "linear_regularized": {
+      "X_dev_transformed_shape": [
+        313,
+        17
+      ],
+      "X_test_transformed_shape": [
+        135,
+        17
+      ],
+      "n_output_features": 17,
+      "output_feature_names": [
+        "num_regular__soil_ph",
+        "num_regular__clay_pct",
+        "num_regular__silt_pct",
+        "num_regular__sand_pct",
+        "num_regular__latitude",
+        "num_regular__longitude",
+        "num_skewed_log1p__soil_ec_dSm",
+        "num_skewed_log1p__soc_pct",
+        "cat__land_use_Agricultural",
+        "cat__land_use_Industrial-Adjacent",
+        "cat__land_use_Urban/Peri-Urban",
+        "cat__land_use_Vegetation/Fallow",
+        "cat__region_cluster_Cauvery_Delta",
+        "cat__region_cluster_Chennai_Ennore",
+        "cat__region_cluster_Coimbatore_Tiruppur",
+        "cat__region_cluster_Ranipet_Vellore",
+        "cat__region_cluster_Salem_Dharmapuri"
+      ],
+      "learned_soil_ec_median_dev_only": 0.589,
+      "matches_dev_median_exactly": true,
+      "dev_nans": 0,
+      "test_nans": 0,
+      "rank_check": null
+    },
+    "distance_kernel_nn": {
+      "X_dev_transformed_shape": [
+        313,
+        17
+      ],
+      "X_test_transformed_shape": [
+        135,
+        17
+      ],
+      "n_output_features": 17,
+      "output_feature_names": [
+        "num_regular__soil_ph",
+        "num_regular__clay_pct",
+        "num_regular__silt_pct",
+        "num_regular__sand_pct",
+        "num_regular__latitude",
+        "num_regular__longitude",
+        "num_skewed_log1p__soil_ec_dSm",
+        "num_skewed_log1p__soc_pct",
+        "cat__land_use_Agricultural",
+        "cat__land_use_Industrial-Adjacent",
+        "cat__land_use_Urban/Peri-Urban",
+        "cat__land_use_Vegetation/Fallow",
+        "cat__region_cluster_Cauvery_Delta",
+        "cat__region_cluster_Chennai_Ennore",
+        "cat__region_cluster_Coimbatore_Tiruppur",
+        "cat__region_cluster_Ranipet_Vellore",
+        "cat__region_cluster_Salem_Dharmapuri"
+      ],
+      "learned_soil_ec_median_dev_only": 0.589,
+      "matches_dev_median_exactly": true,
+      "dev_nans": 0,
+      "test_nans": 0,
+      "rank_check": null
+    }
+  },
+  "stratified_5fold_independent_fit_proof": [
+    {
+      "fold": 1,
+      "train_rows": 250,
+      "val_rows": 63,
+      "fold_train_ec_median": 0.589,
+      "val_nans_after_transform": 0,
+      "fitted_strictly_on_fold_train": true
+    },
+    {
+      "fold": 2,
+      "train_rows": 250,
+      "val_rows": 63,
+      "fold_train_ec_median": 0.592,
+      "val_nans_after_transform": 0,
+      "fitted_strictly_on_fold_train": true
+    },
+    {
+      "fold": 3,
+      "train_rows": 250,
+      "val_rows": 63,
+      "fold_train_ec_median": 0.589,
+      "val_nans_after_transform": 0,
+      "fitted_strictly_on_fold_train": true
+    },
+    {
+      "fold": 4,
+      "train_rows": 251,
+      "val_rows": 62,
+      "fold_train_ec_median": 0.589,
+      "val_nans_after_transform": 0,
+      "fitted_strictly_on_fold_train": true
+    },
+    {
+      "fold": 5,
+      "train_rows": 251,
+      "val_rows": 62,
+      "fold_train_ec_median": 0.5835,
+      "val_nans_after_transform": 0,
+      "fitted_strictly_on_fold_train": true
+    }
+  ],
+  "loro_spatial_cv_checks": {
+    "F_full_primary": {
+      "folds_verified": 5,
+      "unseen_region_handled_cleanly": true
+    },
+    "F_soil_region_ablation": {
+      "folds_verified": 5,
+      "unseen_region_handled_cleanly": true
+    },
+    "F_soil_only_ablation": {
+      "folds_verified": 5,
+      "unseen_region_handled_cleanly": true
+    }
+  }
+}
