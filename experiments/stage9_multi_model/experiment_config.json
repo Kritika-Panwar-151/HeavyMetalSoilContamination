@@ -1,0 +1,142 @@
+{
+  "stage": "Stage 9: Multi-Model Experimentation",
+  "data_used": "data/splits/train_dev.csv ONLY (include_test=False)",
+  "test_holdout_touched": false,
+  "random_state": 42,
+  "cv_protocol": {
+    "method": "StratifiedKFold",
+    "n_splits": 5,
+    "stratify_by": "region_cluster"
+  },
+  "xgboost_available": true,
+  "xgboost_version": "3.2.0",
+  "n_model_configs": 18,
+  "models": [
+    {
+      "model_name": "Ridge_Raw",
+      "family": "Ridge",
+      "preprocessor": "linear_regularized",
+      "log_target": false,
+      "config": "Ridge(alpha=10.0)"
+    },
+    {
+      "model_name": "Ridge_Log1p",
+      "family": "Ridge",
+      "preprocessor": "linear_regularized",
+      "log_target": true,
+      "config": "Ridge(alpha=10.0)"
+    },
+    {
+      "model_name": "Huber_Raw",
+      "family": "Huber",
+      "preprocessor": "linear_regularized",
+      "log_target": false,
+      "config": "HuberRegressor(alpha=1.0, epsilon=1.35, max_iter=1000)"
+    },
+    {
+      "model_name": "Huber_Log1p",
+      "family": "Huber",
+      "preprocessor": "linear_regularized",
+      "log_target": true,
+      "config": "HuberRegressor(alpha=1.0, epsilon=1.35, max_iter=1000)"
+    },
+    {
+      "model_name": "RandomForest_Raw",
+      "family": "RandomForest",
+      "preprocessor": "tree",
+      "log_target": false,
+      "config": "RandomForestRegressor(n_estimators=300, min_samples_leaf=5, max_features='sqrt', random_state=42)"
+    },
+    {
+      "model_name": "RandomForest_Log1p",
+      "family": "RandomForest",
+      "preprocessor": "tree",
+      "log_target": true,
+      "config": "RandomForestRegressor(n_estimators=300, min_samples_leaf=5, max_features='sqrt', random_state=42)"
+    },
+    {
+      "model_name": "ExtraTrees_Raw",
+      "family": "ExtraTrees",
+      "preprocessor": "tree",
+      "log_target": false,
+      "config": "ExtraTreesRegressor(n_estimators=300, min_samples_leaf=5, max_features='sqrt', random_state=42)"
+    },
+    {
+      "model_name": "ExtraTrees_Log1p",
+      "family": "ExtraTrees",
+      "preprocessor": "tree",
+      "log_target": true,
+      "config": "ExtraTreesRegressor(n_estimators=300, min_samples_leaf=5, max_features='sqrt', random_state=42)"
+    },
+    {
+      "model_name": "GradientBoosting_Raw",
+      "family": "GradientBoosting",
+      "preprocessor": "tree",
+      "log_target": false,
+      "config": "GradientBoostingRegressor(n_estimators=100, learning_rate=0.05, max_depth=3, min_samples_leaf=5, subsample=0.8, random_state=42)"
+    },
+    {
+      "model_name": "GradientBoosting_Log1p",
+      "family": "GradientBoosting",
+      "preprocessor": "tree",
+      "log_target": true,
+      "config": "GradientBoostingRegressor(n_estimators=100, learning_rate=0.05, max_depth=3, min_samples_leaf=5, subsample=0.8, random_state=42)"
+    },
+    {
+      "model_name": "HistGradientBoosting_Raw",
+      "family": "HistGradientBoosting",
+      "preprocessor": "tree",
+      "log_target": false,
+      "config": "HistGradientBoostingRegressor(max_iter=100, learning_rate=0.05, max_depth=4, min_samples_leaf=10, l2_regularization=1.0, random_state=42)"
+    },
+    {
+      "model_name": "HistGradientBoosting_Log1p",
+      "family": "HistGradientBoosting",
+      "preprocessor": "tree",
+      "log_target": true,
+      "config": "HistGradientBoostingRegressor(max_iter=100, learning_rate=0.05, max_depth=4, min_samples_leaf=10, l2_regularization=1.0, random_state=42)"
+    },
+    {
+      "model_name": "XGBoost_Raw",
+      "family": "XGBoost",
+      "preprocessor": "tree",
+      "log_target": false,
+      "config": "XGBRegressor(n_estimators=100, learning_rate=0.05, max_depth=3, min_child_weight=5, subsample=0.8, colsample_bytree=0.8, reg_lambda=2.0, random_state=42)"
+    },
+    {
+      "model_name": "XGBoost_Log1p",
+      "family": "XGBoost",
+      "preprocessor": "tree",
+      "log_target": true,
+      "config": "XGBRegressor(n_estimators=100, learning_rate=0.05, max_depth=3, min_child_weight=5, subsample=0.8, colsample_bytree=0.8, reg_lambda=2.0, random_state=42)"
+    },
+    {
+      "model_name": "SVR_RBF_Raw",
+      "family": "SVR_RBF",
+      "preprocessor": "distance_kernel_nn",
+      "log_target": false,
+      "config": "SVR(kernel='rbf', C=1.0, epsilon=0.1, gamma='scale') with fold-fitted target StandardScaler"
+    },
+    {
+      "model_name": "SVR_RBF_Log1p",
+      "family": "SVR_RBF",
+      "preprocessor": "distance_kernel_nn",
+      "log_target": true,
+      "config": "SVR(kernel='rbf', C=1.0, epsilon=0.1, gamma='scale') with fold-fitted target StandardScaler"
+    },
+    {
+      "model_name": "KNN_Raw",
+      "family": "KNN",
+      "preprocessor": "distance_kernel_nn",
+      "log_target": false,
+      "config": "KNeighborsRegressor(n_neighbors=9, weights='distance', p=2)"
+    },
+    {
+      "model_name": "KNN_Log1p",
+      "family": "KNN",
+      "preprocessor": "distance_kernel_nn",
+      "log_target": true,
+      "config": "KNeighborsRegressor(n_neighbors=9, weights='distance', p=2)"
+    }
+  ]
+}

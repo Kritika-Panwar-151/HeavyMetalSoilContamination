@@ -1,0 +1,8 @@
+symbol,best_by_R2,best_by_RMSE,best_by_MAE,best_by_Spearman
+Pb,ExtraTrees_Raw (0.514),ExtraTrees_Raw (17.06),ExtraTrees_Log1p (12.32),ExtraTrees_Log1p (0.618)
+Cd,ExtraTrees_Log1p (0.210),ExtraTrees_Raw (0.50),ExtraTrees_Log1p (0.33),ExtraTrees_Log1p (0.568)
+Cr,Huber_Log1p (0.394),Ridge_Raw (73.77),Huber_Log1p (44.62),Ridge_Raw (0.738)
+Ni,GradientBoosting_Raw (0.537),GradientBoosting_Raw (21.44),XGBoost_Log1p (14.67),HistGradientBoosting_Raw (0.643)
+Zn,RandomForest_Raw (0.307),ExtraTrees_Raw (47.31),ExtraTrees_Log1p (33.55),Ridge_Log1p (0.501)
+Cu,ExtraTrees_Raw (0.347),Ridge_Raw (19.24),ExtraTrees_Log1p (14.21),Huber_Raw (0.590)
+As,ExtraTrees_Raw (-0.053),ExtraTrees_Raw (2.79),Huber_Raw (1.91),Huber_Raw (0.121)
