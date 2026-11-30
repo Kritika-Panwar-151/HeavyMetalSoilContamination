@@ -1,0 +1,54 @@
+{
+  "stage": "Stage 12: Comprehensive Model Comparison",
+  "data_used": "Development 5-fold StratifiedKFold CV (train_dev.csv, n=313) ONLY; test_holdout.csv untouched.",
+  "selection_criteria": [
+    "1. Predictive performance across 6 predictive metals (mean CV R2, RMSE, MAE, MedAE, Spearman rho) without relying on a single metric.",
+    "2. Fold-to-fold stability (low CV R2 SD across 5 folds, zero negative-R2 fold collapses on predictive metals).",
+    "3. Low overfitting gap (Train R2 - CV R2 <= ~0.13) verified by Stage 11 5x4 Nested CV.",
+    "4. Architectural & error-scale diversity (lowest OOF residual correlations across randomized trees, robust/regularized linear models, boosted trees, and RBF kernel SVR; combining Raw + Log1p formulations).",
+    "5. Parsimony & scientific interpretability (preferring FE1b / FE8 over noisy coordinate/land_use features)."
+  ],
+  "recommended_ensemble_pool_stage13": {
+    "core_diverse_base_learners_FE1b": [
+      {
+        "model": "ExtraTrees_Raw",
+        "role": "Primary nonlinear randomized-tree anchor (highest 6-metal R2=0.4051, RMSE=29.44, low overfit gap=0.0784)."
+      },
+      {
+        "model": "ExtraTrees_Log1p",
+        "role": "Log-scale tree anchor (MAE=19.89, strong Cd/Zn/Cu performance, verified +0.0070 Nested CV gain)."
+      },
+      {
+        "model": "Huber_Log1p",
+        "role": "Outlier-robust log-linear anchor (lowest 6-metal MAE=19.77, tightest overfit gap=0.0237, strong Pb/Cr/Ni)."
+      },
+      {
+        "model": "Huber_Raw_or_Ridge_Raw",
+        "role": "Raw-scale regularized linear anchor (Huber_Raw R2=0.3978, Spearman=0.6169; Ridge_Raw R2=0.3969, Nested=0.3946)."
+      },
+      {
+        "model": "GradientBoosting_Raw",
+        "role": "Regularized shallow boosting anchor (+0.0764 Nested CV gain, lowest residual correlation with ExtraTrees=0.978)."
+      },
+      {
+        "model": "XGBoost_Raw",
+        "role": "Regularized L1/L2 gradient boosting anchor (R2=0.3879, lowest residual correlation with ExtraTrees=0.976)."
+      },
+      {
+        "model": "SVR_RBF_Log1p",
+        "role": "Smooth RBF kernel anchor (MAE=19.79, #1 Cr MAE=44.02, lowest residual correlation with ExtraTrees_Raw=0.972)."
+      }
+    ],
+    "metal_specific_additions": {
+      "Cr": "Include tuned RandomForest_Raw (FE0_Baseline_F_full, R2=0.4133) alongside SVR_RBF_Log1p & Huber_Log1p.",
+      "Ni_Zn_Cu": "Include tuned ExtraTrees_Raw / ExtraTrees_Log1p on FE8_Pruned_SoilRegion_Plus_Chem (Ni=0.5508, Zn=0.3451, Cu=0.3835)."
+    },
+    "excluded_from_ensemble_pool": [
+      "DecisionTree_Default / Shallow_d4 (severe variance / negative R2)",
+      "KNN_Raw / Log1p (train R2=1.000, distance dilution)",
+      "Untuned GradientBoosting / HistGradientBoosting / RF_Default (high overfit gaps 0.45-0.60)",
+      "Arsenic (As) models for deployment claiming skill: As remains below Dummy_Mean across every paradigm (report transparently)."
+    ]
+  },
+  "expected_ensemble_behavior_hypothesis": "Pairwise OOF residual correlations across diverse tuned models remain high (0.972-0.989) because ~45-80% of variance is unmeasured within-region point-source variability; therefore Stage 13 ensembles should be rigorously tested against the best single tuned model per metal rather than assumed to outperform automatically."
+}

@@ -1,0 +1,868 @@
+{
+  "Ridge_Raw": {
+    "family": "Ridge",
+    "model_family_preset": "linear_regularized",
+    "target_transform": "raw",
+    "search_type": "GridSearchCV",
+    "n_iter": null,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "alpha": [
+        0.1,
+        0.5,
+        1.0,
+        2.0,
+        5.0,
+        10.0,
+        20.0,
+        40.0,
+        80.0,
+        150.0,
+        300.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "model__alpha": [
+        0.5,
+        2.0,
+        5.0,
+        10.0,
+        20.0,
+        40.0,
+        80.0,
+        150.0
+      ]
+    }
+  },
+  "Ridge_Log1p": {
+    "family": "Ridge",
+    "model_family_preset": "linear_regularized",
+    "target_transform": "log1p",
+    "search_type": "GridSearchCV",
+    "n_iter": null,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "alpha": [
+        0.1,
+        0.5,
+        1.0,
+        2.0,
+        5.0,
+        10.0,
+        20.0,
+        40.0,
+        80.0,
+        150.0,
+        300.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "regressor__model__alpha": [
+        0.5,
+        2.0,
+        5.0,
+        10.0,
+        20.0,
+        40.0,
+        80.0,
+        150.0
+      ]
+    }
+  },
+  "Huber_Raw": {
+    "family": "Huber",
+    "model_family_preset": "linear_regularized",
+    "target_transform": "raw",
+    "search_type": "GridSearchCV",
+    "n_iter": null,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "alpha": [
+        0.01,
+        0.1,
+        0.5,
+        1.0,
+        5.0,
+        15.0,
+        40.0
+      ],
+      "epsilon": [
+        1.1,
+        1.25,
+        1.35,
+        1.5,
+        1.75,
+        2.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "model__alpha": [
+        0.1,
+        0.5,
+        1.0,
+        5.0,
+        15.0
+      ],
+      "model__epsilon": [
+        1.25,
+        1.35,
+        1.5,
+        1.75
+      ]
+    }
+  },
+  "Huber_Log1p": {
+    "family": "Huber",
+    "model_family_preset": "linear_regularized",
+    "target_transform": "log1p",
+    "search_type": "GridSearchCV",
+    "n_iter": null,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "alpha": [
+        0.01,
+        0.1,
+        0.5,
+        1.0,
+        5.0,
+        15.0,
+        40.0
+      ],
+      "epsilon": [
+        1.1,
+        1.25,
+        1.35,
+        1.5,
+        1.75,
+        2.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "regressor__model__alpha": [
+        0.1,
+        0.5,
+        1.0,
+        5.0,
+        15.0
+      ],
+      "regressor__model__epsilon": [
+        1.25,
+        1.35,
+        1.5,
+        1.75
+      ]
+    }
+  },
+  "ExtraTrees_Raw": {
+    "family": "ExtraTrees",
+    "model_family_preset": "tree",
+    "target_transform": "raw",
+    "search_type": "RandomizedSearchCV",
+    "n_iter": 36,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "n_estimators": [
+        300,
+        500
+      ],
+      "max_depth": [
+        null,
+        6,
+        10,
+        14
+      ],
+      "min_samples_leaf": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "min_samples_split": [
+        2,
+        6,
+        10
+      ],
+      "max_features": [
+        "sqrt",
+        0.5,
+        0.7,
+        1.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "model__n_estimators": [
+        300
+      ],
+      "model__max_depth": [
+        null,
+        8,
+        12
+      ],
+      "model__min_samples_leaf": [
+        3,
+        5,
+        8
+      ],
+      "model__max_features": [
+        "sqrt",
+        0.6,
+        1.0
+      ]
+    }
+  },
+  "ExtraTrees_Log1p": {
+    "family": "ExtraTrees",
+    "model_family_preset": "tree",
+    "target_transform": "log1p",
+    "search_type": "RandomizedSearchCV",
+    "n_iter": 36,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "n_estimators": [
+        300,
+        500
+      ],
+      "max_depth": [
+        null,
+        6,
+        10,
+        14
+      ],
+      "min_samples_leaf": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "min_samples_split": [
+        2,
+        6,
+        10
+      ],
+      "max_features": [
+        "sqrt",
+        0.5,
+        0.7,
+        1.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "regressor__model__n_estimators": [
+        300
+      ],
+      "regressor__model__max_depth": [
+        null,
+        8,
+        12
+      ],
+      "regressor__model__min_samples_leaf": [
+        3,
+        5,
+        8
+      ],
+      "regressor__model__max_features": [
+        "sqrt",
+        0.6,
+        1.0
+      ]
+    }
+  },
+  "RandomForest_Raw": {
+    "family": "RandomForest",
+    "model_family_preset": "tree",
+    "target_transform": "raw",
+    "search_type": "RandomizedSearchCV",
+    "n_iter": 36,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "n_estimators": [
+        300,
+        500
+      ],
+      "max_depth": [
+        null,
+        6,
+        10,
+        14
+      ],
+      "min_samples_leaf": [
+        2,
+        4,
+        5,
+        8,
+        12
+      ],
+      "min_samples_split": [
+        2,
+        5,
+        10
+      ],
+      "max_features": [
+        "sqrt",
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "model__n_estimators": [
+        300
+      ],
+      "model__max_depth": [
+        null,
+        8,
+        12
+      ],
+      "model__min_samples_leaf": [
+        3,
+        5,
+        8
+      ],
+      "model__max_features": [
+        "sqrt",
+        0.6,
+        1.0
+      ]
+    }
+  },
+  "RandomForest_Log1p": {
+    "family": "RandomForest",
+    "model_family_preset": "tree",
+    "target_transform": "log1p",
+    "search_type": "RandomizedSearchCV",
+    "n_iter": 36,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "n_estimators": [
+        300,
+        500
+      ],
+      "max_depth": [
+        null,
+        6,
+        10,
+        14
+      ],
+      "min_samples_leaf": [
+        2,
+        4,
+        5,
+        8,
+        12
+      ],
+      "min_samples_split": [
+        2,
+        5,
+        10
+      ],
+      "max_features": [
+        "sqrt",
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "regressor__model__n_estimators": [
+        300
+      ],
+      "regressor__model__max_depth": [
+        null,
+        8,
+        12
+      ],
+      "regressor__model__min_samples_leaf": [
+        3,
+        5,
+        8
+      ],
+      "regressor__model__max_features": [
+        "sqrt",
+        0.6,
+        1.0
+      ]
+    }
+  },
+  "GradientBoosting_Raw": {
+    "family": "GradientBoosting",
+    "model_family_preset": "tree",
+    "target_transform": "raw",
+    "search_type": "RandomizedSearchCV",
+    "n_iter": 36,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "n_estimators": [
+        60,
+        100,
+        150,
+        250
+      ],
+      "learning_rate": [
+        0.02,
+        0.03,
+        0.05,
+        0.08
+      ],
+      "max_depth": [
+        1,
+        2,
+        3
+      ],
+      "min_samples_leaf": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "subsample": [
+        0.65,
+        0.8,
+        0.95
+      ],
+      "max_features": [
+        "sqrt",
+        0.6,
+        1.0
+      ],
+      "loss": [
+        "squared_error",
+        "huber"
+      ]
+    },
+    "nested_inner_param_space": {
+      "model__n_estimators": [
+        60,
+        100,
+        150
+      ],
+      "model__learning_rate": [
+        0.03,
+        0.05
+      ],
+      "model__max_depth": [
+        1,
+        2,
+        3
+      ],
+      "model__min_samples_leaf": [
+        5,
+        10,
+        15
+      ],
+      "model__subsample": [
+        0.8
+      ]
+    }
+  },
+  "GradientBoosting_Log1p": {
+    "family": "GradientBoosting",
+    "model_family_preset": "tree",
+    "target_transform": "log1p",
+    "search_type": "RandomizedSearchCV",
+    "n_iter": 36,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "n_estimators": [
+        60,
+        100,
+        150,
+        250
+      ],
+      "learning_rate": [
+        0.02,
+        0.03,
+        0.05,
+        0.08
+      ],
+      "max_depth": [
+        1,
+        2,
+        3
+      ],
+      "min_samples_leaf": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "subsample": [
+        0.65,
+        0.8,
+        0.95
+      ],
+      "max_features": [
+        "sqrt",
+        0.6,
+        1.0
+      ],
+      "loss": [
+        "squared_error",
+        "huber"
+      ]
+    },
+    "nested_inner_param_space": {
+      "regressor__model__n_estimators": [
+        60,
+        100,
+        150
+      ],
+      "regressor__model__learning_rate": [
+        0.03,
+        0.05
+      ],
+      "regressor__model__max_depth": [
+        1,
+        2,
+        3
+      ],
+      "regressor__model__min_samples_leaf": [
+        5,
+        10,
+        15
+      ],
+      "regressor__model__subsample": [
+        0.8
+      ]
+    }
+  },
+  "XGBoost_Raw": {
+    "family": "XGBoost",
+    "model_family_preset": "tree",
+    "target_transform": "raw",
+    "search_type": "RandomizedSearchCV",
+    "n_iter": 36,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "n_estimators": [
+        60,
+        100,
+        150,
+        250
+      ],
+      "learning_rate": [
+        0.02,
+        0.03,
+        0.05,
+        0.08
+      ],
+      "max_depth": [
+        2,
+        3,
+        4
+      ],
+      "min_child_weight": [
+        3,
+        5,
+        10,
+        15,
+        20
+      ],
+      "subsample": [
+        0.65,
+        0.8,
+        0.95
+      ],
+      "colsample_bytree": [
+        0.5,
+        0.7,
+        0.9
+      ],
+      "reg_lambda": [
+        1.0,
+        2.0,
+        5.0,
+        10.0,
+        25.0
+      ],
+      "reg_alpha": [
+        0.0,
+        0.1,
+        0.5,
+        2.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "model__n_estimators": [
+        80,
+        120
+      ],
+      "model__learning_rate": [
+        0.03,
+        0.05
+      ],
+      "model__max_depth": [
+        2,
+        3
+      ],
+      "model__min_child_weight": [
+        5,
+        10,
+        15
+      ],
+      "model__reg_lambda": [
+        2.0,
+        10.0
+      ],
+      "model__subsample": [
+        0.8
+      ],
+      "model__colsample_bytree": [
+        0.7
+      ]
+    }
+  },
+  "XGBoost_Log1p": {
+    "family": "XGBoost",
+    "model_family_preset": "tree",
+    "target_transform": "log1p",
+    "search_type": "RandomizedSearchCV",
+    "n_iter": 36,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "n_estimators": [
+        60,
+        100,
+        150,
+        250
+      ],
+      "learning_rate": [
+        0.02,
+        0.03,
+        0.05,
+        0.08
+      ],
+      "max_depth": [
+        2,
+        3,
+        4
+      ],
+      "min_child_weight": [
+        3,
+        5,
+        10,
+        15,
+        20
+      ],
+      "subsample": [
+        0.65,
+        0.8,
+        0.95
+      ],
+      "colsample_bytree": [
+        0.5,
+        0.7,
+        0.9
+      ],
+      "reg_lambda": [
+        1.0,
+        2.0,
+        5.0,
+        10.0,
+        25.0
+      ],
+      "reg_alpha": [
+        0.0,
+        0.1,
+        0.5,
+        2.0
+      ]
+    },
+    "nested_inner_param_space": {
+      "regressor__model__n_estimators": [
+        80,
+        120
+      ],
+      "regressor__model__learning_rate": [
+        0.03,
+        0.05
+      ],
+      "regressor__model__max_depth": [
+        2,
+        3
+      ],
+      "regressor__model__min_child_weight": [
+        5,
+        10,
+        15
+      ],
+      "regressor__model__reg_lambda": [
+        2.0,
+        10.0
+      ],
+      "regressor__model__subsample": [
+        0.8
+      ],
+      "regressor__model__colsample_bytree": [
+        0.7
+      ]
+    }
+  },
+  "SVR_RBF_Raw": {
+    "family": "SVR_RBF",
+    "model_family_preset": "distance_kernel_nn",
+    "target_transform": "raw",
+    "search_type": "GridSearchCV",
+    "n_iter": null,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "C": [
+        0.25,
+        0.5,
+        1.0,
+        2.5,
+        5.0,
+        10.0
+      ],
+      "gamma": [
+        "scale",
+        0.01,
+        0.03,
+        0.1,
+        0.3
+      ],
+      "epsilon": [
+        0.02,
+        0.05,
+        0.1,
+        0.2
+      ]
+    },
+    "nested_inner_param_space": {
+      "regressor__model__C": [
+        0.5,
+        1.0,
+        2.5,
+        5.0
+      ],
+      "regressor__model__gamma": [
+        "scale",
+        0.03,
+        0.1
+      ],
+      "regressor__model__epsilon": [
+        0.05,
+        0.1
+      ]
+    }
+  },
+  "SVR_RBF_Log1p": {
+    "family": "SVR_RBF",
+    "model_family_preset": "distance_kernel_nn",
+    "target_transform": "log1p",
+    "search_type": "GridSearchCV",
+    "n_iter": null,
+    "scoring_refit": "r2",
+    "scoring_logged": [
+      "r2",
+      "neg_root_mean_squared_error",
+      "neg_mean_absolute_error"
+    ],
+    "param_space": {
+      "C": [
+        0.25,
+        0.5,
+        1.0,
+        2.5,
+        5.0,
+        10.0
+      ],
+      "gamma": [
+        "scale",
+        0.01,
+        0.03,
+        0.1,
+        0.3
+      ],
+      "epsilon": [
+        0.02,
+        0.05,
+        0.1,
+        0.2
+      ]
+    },
+    "nested_inner_param_space": {
+      "regressor__model__C": [
+        0.5,
+        1.0,
+        2.5,
+        5.0
+      ],
+      "regressor__model__gamma": [
+        "scale",
+        0.03,
+        0.1
+      ],
+      "regressor__model__epsilon": [
+        0.05,
+        0.1
+      ]
+    }
+  }
+}

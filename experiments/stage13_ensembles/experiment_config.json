@@ -1,0 +1,126 @@
+{
+  "stage": "Stage 13: Ensemble Learning Experiments",
+  "data_used": "data/splits/train_dev.csv ONLY (include_test=False)",
+  "test_holdout_touched": false,
+  "upstream_files_verified_unmodified": true,
+  "outer_cv": {
+    "method": "StratifiedKFold",
+    "n_splits": 5,
+    "random_state": 42,
+    "stratify_by": "region_cluster"
+  },
+  "inner_cv_for_weights_and_stacking": {
+    "method": "StratifiedKFold",
+    "n_splits": 4,
+    "random_state": 42,
+    "stratify_by": "region_cluster"
+  },
+  "n_ensemble_configs": 13,
+  "ensemble_configs": [
+    {
+      "ensemble_name": "Ens_SimpleAvg_Core6_FE1b",
+      "pool": "Core6_FE1b",
+      "method": "simple_avg",
+      "family_label": "Simple Averaging",
+      "kwargs": {}
+    },
+    {
+      "ensemble_name": "Ens_SimpleAvg_Top3Diverse_FE1b",
+      "pool": "Top3Diverse_FE1b",
+      "method": "simple_avg",
+      "family_label": "Simple Averaging",
+      "kwargs": {}
+    },
+    {
+      "ensemble_name": "Ens_SimpleAvg_TreeLinearPair_FE1b",
+      "pool": "TreeLinearPair_FE1b",
+      "method": "simple_avg",
+      "family_label": "Simple Averaging",
+      "kwargs": {}
+    },
+    {
+      "ensemble_name": "Ens_SimpleAvg_Tailored7",
+      "pool": "Tailored7",
+      "method": "simple_avg",
+      "family_label": "Simple Averaging",
+      "kwargs": {}
+    },
+    {
+      "ensemble_name": "Ens_WeightedSimplex_Reg0_Core6_FE1b",
+      "pool": "Core6_FE1b",
+      "method": "simplex_weighted",
+      "family_label": "Weighted Averaging",
+      "kwargs": {
+        "reg_uniform": 0.0
+      }
+    },
+    {
+      "ensemble_name": "Ens_WeightedSimplex_Reg005_Core6_FE1b",
+      "pool": "Core6_FE1b",
+      "method": "simplex_weighted",
+      "family_label": "Weighted Averaging",
+      "kwargs": {
+        "reg_uniform": 0.05
+      }
+    },
+    {
+      "ensemble_name": "Ens_WeightedSimplex_Reg025_Core6_FE1b",
+      "pool": "Core6_FE1b",
+      "method": "simplex_weighted",
+      "family_label": "Weighted Averaging",
+      "kwargs": {
+        "reg_uniform": 0.25
+      }
+    },
+    {
+      "ensemble_name": "Ens_WeightedSimplex_Reg005_Tailored7",
+      "pool": "Tailored7",
+      "method": "simplex_weighted",
+      "family_label": "Weighted Averaging",
+      "kwargs": {
+        "reg_uniform": 0.05
+      }
+    },
+    {
+      "ensemble_name": "Ens_Stack_RidgeCV_Core6_FE1b",
+      "pool": "Core6_FE1b",
+      "method": "ridge_stack",
+      "family_label": "Stacking",
+      "kwargs": {}
+    },
+    {
+      "ensemble_name": "Ens_Stack_NonNegRidge50_Core6_FE1b",
+      "pool": "Core6_FE1b",
+      "method": "nonneg_ridge_stack",
+      "family_label": "Stacking",
+      "kwargs": {
+        "meta_alpha": 50.0
+      }
+    },
+    {
+      "ensemble_name": "Ens_Stack_Huber10_Core6_FE1b",
+      "pool": "Core6_FE1b",
+      "method": "huber_stack",
+      "family_label": "Stacking",
+      "kwargs": {
+        "meta_alpha": 10.0
+      }
+    },
+    {
+      "ensemble_name": "Ens_Stack_RidgeCV_Tailored7",
+      "pool": "Tailored7",
+      "method": "ridge_stack",
+      "family_label": "Stacking",
+      "kwargs": {}
+    },
+    {
+      "ensemble_name": "Ens_Stack_NonNegRidge50_Tailored7",
+      "pool": "Tailored7",
+      "method": "nonneg_ridge_stack",
+      "family_label": "Stacking",
+      "kwargs": {
+        "meta_alpha": 50.0
+      }
+    }
+  ]
+}

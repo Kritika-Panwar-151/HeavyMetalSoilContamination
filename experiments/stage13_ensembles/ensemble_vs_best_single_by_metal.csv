@@ -1,0 +1,8 @@
+symbol,best_single_by_r2,single_r2,single_r2_std,single_rmse,best_ens_by_r2,ens_r2,ens_r2_std,ens_rmse,delta_r2_ens_minus_single,best_single_by_mae,single_mae,best_ens_by_mae,ens_mae,delta_mae_ens_minus_single
+Pb,ExtraTrees_Raw (FE1b),0.5259,0.0789,16.835,Ens_SimpleAvg_TreeLinearPair_FE1b,0.5303,0.0815,16.7536,0.0044,Huber_Log1p (FE1b),12.1015,Ens_SimpleAvg_TreeLinearPair_FE1b,12.1161,0.0146
+Cd,ExtraTrees_Raw (FE1b),0.2309,0.0813,0.4914,Ens_WeightedSimplex_Reg0_Core6_FE1b,0.2334,0.0811,0.4909,0.0025,ExtraTrees_Log1p (FE1b),0.3281,Ens_Stack_Huber10_Core6_FE1b,0.3268,-0.0013
+Cr,RandomForest_Raw (FE0_),0.4133,0.0748,72.4351,Ens_Stack_NonNegRidge50_Tailored7,0.4201,0.0935,72.086,0.0068,SVR_RBF_Log1p (FE1b),44.0184,Ens_Stack_Huber10_Core6_FE1b,44.755,0.7366
+Ni,ExtraTrees_Raw (FE8_),0.5508,0.0569,21.0776,Ens_Stack_RidgeCV_Core6_FE1b,0.5737,0.0753,20.4754,0.0229,Huber_Log1p (FE1b),14.5465,Ens_Stack_Huber10_Core6_FE1b,14.4632,-0.0833
+Zn,ExtraTrees_Raw (FE8_),0.3451,0.0965,46.0639,Ens_WeightedSimplex_Reg0_Core6_FE1b,0.3432,0.1066,46.1228,-0.0019,ExtraTrees_Log1p (FE8_),32.8062,Ens_SimpleAvg_Core6_FE1b,32.9006,0.0944
+Cu,ExtraTrees_Raw (FE8_),0.3835,0.0629,18.7869,Ens_SimpleAvg_Tailored7,0.3875,0.0789,18.7078,0.004,ExtraTrees_Log1p (FE8_),13.8397,Ens_SimpleAvg_TreeLinearPair_FE1b,13.8089,-0.0308
+As,ExtraTrees_Raw (FE1b),-0.0221,0.0327,2.7502,Ens_Stack_NonNegRidge50_Core6_FE1b,-0.0174,0.0217,2.7452,0.0047,SVR_RBF_Raw (FE1b),1.8883,Ens_Stack_Huber10_Core6_FE1b,1.9067,0.0184

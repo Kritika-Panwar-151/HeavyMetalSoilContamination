@@ -1,0 +1,69 @@
+{
+  "stage": "Stage 10: Feature Engineering Investigation",
+  "data_partition": "data/splits/train_dev.csv ONLY (n=313; test_holdout untouched)",
+  "cv_protocol": "5-fold StratifiedKFold (random_state=42, stratified by region_cluster)",
+  "retained_feature_configurations": [
+    {
+      "fe_config": "FE1b_Prune_Coords_And_LandUse",
+      "status": "PRIMARY_RECOMMENDED_DEFAULT",
+      "features_kept": [
+        "soil_ph",
+        "soil_ec_dSm",
+        "soc_pct",
+        "clay_pct",
+        "silt_pct",
+        "sand_pct",
+        "region_cluster"
+      ],
+      "features_pruned": [
+        "latitude",
+        "longitude",
+        "land_use"
+      ],
+      "empirical_evidence_6metal_mean": {
+        "Huber_Log1p": {"cv_r2_delta": 0.0198, "cv_mae_reduction_pct": 1.60, "avg_folds_improved_r2": "3.83/5"},
+        "Ridge_Raw": {"cv_r2_delta": 0.0168, "cv_mae_reduction_pct": 1.64, "avg_folds_improved_r2": "3.17/5"},
+        "ExtraTrees_Raw": {"cv_r2_delta": 0.0161, "cv_mae_reduction_pct": 1.82, "avg_folds_improved_r2": "3.50/5"},
+        "ExtraTrees_Log1p": {"cv_r2_delta": 0.0121, "cv_mae_reduction_pct": 1.51, "avg_folds_improved_r2": "3.17/5"}
+      },
+      "rationale": "Eliminates coordinate noise/clamping (within-region Moran's I ~ 0, 20 dev rows clamped at 80.3 E) and non-predictive land_use (Kruskal-Wallis p >= 0.063), boosting signal-to-noise on n=313."
+    },
+    {
+      "fe_config": "FE8_Pruned_SoilRegion_Plus_Chem",
+      "status": "SECONDARY_METAL_AND_FAMILY_CANDIDATE",
+      "derived_features_added": [
+        "log_soc_x_clay",
+        "cec_proxy",
+        "ph_x_log_soc",
+        "ec_per_sorption",
+        "soc_clay_ratio"
+      ],
+      "empirical_evidence": {
+        "ExtraTrees_Raw_6metal_spearman_rho": {"rho": 0.6134, "delta_rho": 0.0282},
+        "Ni_ExtraTrees_Raw": {"cv_r2": 0.5420, "delta_r2": 0.0079, "folds_improved_rho": "5/5"},
+        "Cu_ExtraTrees_Raw": {"cv_r2": 0.3821, "delta_r2": 0.0350, "folds_improved_r2": "5/5", "folds_improved_mae": "5/5"},
+        "Zn_Huber_Log1p": {"delta_r2": 0.0531, "folds_improved_r2": "5/5", "folds_improved_mae": "5/5"}
+      },
+      "rationale": "Combines FE1b noise pruning with organo-mineral sorption and CEC indices; strongest rank correlation (rho=0.613) and top gains on divalent transition metals (Ni, Cu, Zn)."
+    },
+    {
+      "fe_config": "FE0_Baseline_F_full",
+      "status": "RETAIN_AS_REFERENCE_AND_FOR_RF_XGBOOST",
+      "rationale": "RandomForest_Raw and XGBoost_Log1p achieved their best 6-metal mean CV R2 on FE0_Baseline_F_full, so Stage 11 tuning should compare FE0 vs FE1b/FE8 per model family rather than forcing one feature set on all algorithms."
+    }
+  ],
+  "target_transform_recommendation": {
+    "retained": ["raw", "log1p"],
+    "rejected": ["boxcox"],
+    "rationale": "Fixed log1p outperforms fold-fitted Box-Cox on 6-metal mean CV R2 across all 5 model families with comparable or better MAE; Raw remains optimal for R2/RMSE while Log1p remains optimal for MAE/MedAE and non-negativity."
+  },
+  "rejected_feature_engineering_approaches": [
+    "FE1a_Prune_Coords_SoilRegion (dominated by FE1b)",
+    "FE2_Compositional_Texture (degrades ExtraTrees, RF, Ridge, XGBoost)",
+    "FE4_Spatial_Centroid_Distances & FE4b_Spatial_Centroids_NoRawCoords (degrades 6-metal mean across trees and boosting; confirms zero within-region spatial gradient)",
+    "FE6a_Boundary_Flags (zero/negative impact)",
+    "FE6b_YeoJohnson_Features (outperformed by targeted Stage 6 log1p on EC/SOC)",
+    "FE7a_Full_Plus_Chem_Comp & FE7b_SoilRegion_Plus_Chem_Comp (over-parameterization / collinearity on n=250 train folds)"
+  ],
+  "soil_only_loro_conclusion": "Soil chemistry indices (FE3) modestly improve pure soil-only Spearman rho (e.g. ExtraTrees 0.0424 -> 0.0582 Stratified; 0.0627 -> 0.0774 LORO), but out-of-region LORO R2 remains strongly negative (-0.23 to -2.18), confirming unmeasured regional industrial/geogenic baselines cannot be recovered from topsoil chemistry alone."
+}

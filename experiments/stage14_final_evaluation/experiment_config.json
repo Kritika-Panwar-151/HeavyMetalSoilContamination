@@ -1,0 +1,29 @@
+{
+  "stage": "Stage 14: Final Model Selection and Unseen Test Evaluation",
+  "primary_selected_model": "Ens_SimpleAvg_TreeLinearPair_FE1b (50% ExtraTrees_Raw + 50% Huber_Log1p on FE1b_Prune_Coords_And_LandUse)",
+  "selection_basis": "Strictly selected from Stages 7-13 development CV results prior to accessing test_holdout.csv.",
+  "retuned_on_test": false,
+  "upstream_files_verified_unmodified": {
+    "DataSet.csv": true,
+    "cleaned_soil_dataset.csv": true,
+    "train_dev.csv": true,
+    "test_holdout.csv": true
+  },
+  "random_state": 42,
+  "environment": {
+    "python_version": "3.11.9",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "scikit_learn": "1.8.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "xgboost": "3.2.0",
+    "joblib": "1.6.0"
+  },
+  "data_splits": {
+    "train_dev_n": 313,
+    "test_holdout_n": 135,
+    "arsenic_dev_n": 305,
+    "arsenic_test_n": 129
+  },
+  "applicability_domain_note": "Primary model uses FE1b (6 intrinsic soil properties + region_cluster) and was evaluated on the 30% stratified within-region test holdout across the 5 Tamil Nadu clusters; Stage 7/8/10 LORO CV demonstrated that out-of-region extrapolation cannot recover unobserved regional contamination baselines."
+}

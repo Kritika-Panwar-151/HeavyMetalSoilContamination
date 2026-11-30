@@ -1,0 +1,24 @@
+{
+  "stage": "Stage 11: Hyperparameter Optimization",
+  "data_used": "data/splits/train_dev.csv ONLY (include_test=False)",
+  "test_holdout_touched": false,
+  "upstream_files_verified_unmodified": true,
+  "random_state": 42,
+  "cv_protocol": {
+    "method": "StratifiedKFold",
+    "n_splits": 5,
+    "stratify_by": "region_cluster"
+  },
+  "nested_cv_protocol": {
+    "outer_splits": 5,
+    "inner_splits": 4,
+    "stratify_by": "region_cluster"
+  },
+  "xgboost_available": true,
+  "primary_fe_config": "FE1b_Prune_Coords_And_LandUse",
+  "secondary_fe_configs": [
+    "FE8_Pruned_SoilRegion_Plus_Chem",
+    "FE0_Baseline_F_full"
+  ],
+  "n_primary_model_configs": 14
+}

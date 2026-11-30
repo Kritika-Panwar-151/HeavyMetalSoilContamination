@@ -1,0 +1,112 @@
+{
+  "stage": "Stage 10: Feature Engineering Investigation",
+  "data_used": "data/splits/train_dev.csv ONLY (include_test=False)",
+  "test_holdout_touched": false,
+  "upstream_files_verified_unmodified": true,
+  "random_state": 42,
+  "cv_protocol": {
+    "method": "StratifiedKFold",
+    "n_splits": 5,
+    "stratify_by": "region_cluster"
+  },
+  "xgboost_available": true,
+  "fe_configs": {
+    "FE0_Baseline_F_full": "Stage 6/9 baseline (10 raw features: 6 soil + lat/lon + land_use + region_cluster).",
+    "FE1a_Prune_Coords_SoilRegion": "Prune raw latitude/longitude (F_soil_region_ablation: 8 features) due to within-region Moran's I ~ 0 and coastal clamping.",
+    "FE1b_Prune_Coords_And_LandUse": "Prune raw latitude/longitude AND land_use (7 features: 6 soil + region_cluster) since land_use had p >= 0.063 in EDA.",
+    "FE2_Compositional_Texture": "Aitchison compositional geometry: fine_fraction, log(clay/sand), log(clay/silt), alr_silt (replacing raw simplex for linear/SVR; augmenting + CLR for trees).",
+    "FE3_Soil_Chemistry_Indices": "Soil sorption/mobilization indices: log1p(SOC)*clay, pedotransfer CEC proxy, pH*log1p(SOC), EC/sorption competition, SOC/clay saturation.",
+    "FE4_Spatial_Centroid_Distances": "Fold-fitted Haversine distances (km) to 5 regional centroids + distance to own centroid + fold-fitted 2D coordinate PCA axes.",
+    "FE4b_Spatial_Centroids_NoRawCoords": "Replace raw clamped lat/lon with fold-fitted Haversine centroid distances and rotated coordinate PCA axes.",
+    "FE5_Region_Soil_Interactions": "Fold-fitted region_cluster x z(log1p(SOC)) interaction terms + region-centered deviations for SOC, clay, and pH.",
+    "FE6a_Boundary_Flags": "Data-quality regime indicators for Stage 2/3 clamping artifacts (SOC=0.15 floor, silt<5%, clamped NE coastal coordinates).",
+    "FE6b_YeoJohnson_Features": "Fold-fitted Yeo-Johnson power transformation across all numerical predictors (replacing manual log1p on EC/SOC).",
+    "FE7a_Full_Plus_Chem_Comp": "Combined domain FE on F_full_primary: Soil Chemistry sorption indices (FE3) + Compositional Texture geometry (FE2).",
+    "FE7b_SoilRegion_Plus_Chem_Comp": "Combined domain FE without raw lat/lon (FE1a): Soil Chemistry indices (FE3) + Compositional Texture (FE2).",
+    "FE8_Pruned_SoilRegion_Plus_Chem": "Pruned Soil+Region (FE1b: no lat/lon, no land_use) + Soil Chemistry sorption indices (FE3).",
+    "FE9_Pruned_SoilRegion_Plus_RegInter": "Pruned Soil+Region (FE1b: no lat/lon, no land_use) + Region x z(log1p(SOC)) interactions & deviations (FE5)."
+  },
+  "models_evaluated": [
+    "Ridge_Raw",
+    "Ridge_Log1p",
+    "Huber_Log1p",
+    "ExtraTrees_Raw",
+    "ExtraTrees_Log1p",
+    "RandomForest_Raw",
+    "RandomForest_Log1p",
+    "GradientBoosting_Raw",
+    "SVR_RBF_Raw",
+    "XGBoost_Log1p"
+  ],
+  "leakage_audit": {
+    "guardrail_verified": true,
+    "fold_fitted_centroids_differ": true,
+    "fold1_chennai_centroid": [
+      13.103307,
+      80.102265
+    ],
+    "fold2_chennai_centroid": [
+      13.029936,
+      80.104917
+    ],
+    "all_configs_finite_output": true,
+    "linear_regularized_feature_counts": [
+      {
+        "fe_config": "FE0_Baseline_F_full",
+        "n_features_linear_regularized": 17
+      },
+      {
+        "fe_config": "FE1a_Prune_Coords_SoilRegion",
+        "n_features_linear_regularized": 15
+      },
+      {
+        "fe_config": "FE1b_Prune_Coords_And_LandUse",
+        "n_features_linear_regularized": 11
+      },
+      {
+        "fe_config": "FE2_Compositional_Texture",
+        "n_features_linear_regularized": 18
+      },
+      {
+        "fe_config": "FE3_Soil_Chemistry_Indices",
+        "n_features_linear_regularized": 22
+      },
+      {
+        "fe_config": "FE4_Spatial_Centroid_Distances",
+        "n_features_linear_regularized": 25
+      },
+      {
+        "fe_config": "FE4b_Spatial_Centroids_NoRawCoords",
+        "n_features_linear_regularized": 23
+      },
+      {
+        "fe_config": "FE5_Region_Soil_Interactions",
+        "n_features_linear_regularized": 25
+      },
+      {
+        "fe_config": "FE6a_Boundary_Flags",
+        "n_features_linear_regularized": 20
+      },
+      {
+        "fe_config": "FE6b_YeoJohnson_Features",
+        "n_features_linear_regularized": 17
+      },
+      {
+        "fe_config": "FE7a_Full_Plus_Chem_Comp",
+        "n_features_linear_regularized": 23
+      },
+      {
+        "fe_config": "FE7b_SoilRegion_Plus_Chem_Comp",
+        "n_features_linear_regularized": 21
+      },
+      {
+        "fe_config": "FE8_Pruned_SoilRegion_Plus_Chem",
+        "n_features_linear_regularized": 16
+      },
+      {
+        "fe_config": "FE9_Pruned_SoilRegion_Plus_RegInter",
+        "n_features_linear_regularized": 19
+      }
+    ]
+  }
+}

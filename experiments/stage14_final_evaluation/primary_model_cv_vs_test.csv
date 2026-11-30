@@ -1,0 +1,8 @@
+target,symbol,model_key,is_primary_selected,n_dev,n_test,cv_r2_mean,cv_r2_std,cv_rmse_mean,cv_rmse_std,cv_mae_mean,cv_mae_std,cv_spearman_rho_mean,dev_full_fit_r2,test_r2,test_rmse,test_mae,test_medae,test_spearman_rho,test_mean_bias,test_mae_reduction_vs_dummy_pct,delta_test_minus_cv_r2,z_score_test_vs_cv_r2,delta_test_minus_cv_mae,n_negative_test_preds
+lead_mg_kg,Pb,Primary_Ens_TreeLinearPair_FE1b,True,313,135,0.5303,0.0815,16.7536,2.5885,12.1161,1.3377,0.6337,0.6097,0.5092,20.0918,13.7003,8.8508,0.6552,5.0167,30.11,-0.0211,-0.259,1.5842,0
+cadmium_mg_kg,Cd,Primary_Ens_TreeLinearPair_FE1b,True,313,135,0.2308,0.0783,0.4925,0.1403,0.334,0.0532,0.5394,0.2822,0.2219,0.3892,0.2973,0.2428,0.511,-0.0433,15.74,-0.0089,-0.114,-0.0367,0
+chromium_mg_kg,Cr,Primary_Ens_TreeLinearPair_FE1b,True,313,135,0.4115,0.1054,72.6817,19.7988,45.0019,6.0687,0.7346,0.4215,0.4905,66.9422,42.5733,25.5725,0.7906,11.377,40.54,0.079,0.75,-2.4286,0
+nickel_mg_kg,Ni,Primary_Ens_TreeLinearPair_FE1b,True,313,135,0.5564,0.0588,20.9235,3.4944,14.6076,1.2968,0.6292,0.6187,0.5424,22.9921,14.7348,10.8392,0.6399,2.6253,38.46,-0.014,-0.238,0.1272,0
+zinc_mg_kg,Zn,Primary_Ens_TreeLinearPair_FE1b,True,313,135,0.3387,0.1024,46.284,12.9221,33.0183,7.0456,0.5394,0.3492,0.3551,39.6493,28.8892,20.9775,0.5326,-0.7882,25.81,0.0164,0.16,-4.1291,0
+copper_mg_kg,Cu,Primary_Ens_TreeLinearPair_FE1b,True,313,135,0.384,0.0764,18.7644,2.7023,13.8089,1.3288,0.6095,0.4618,0.3821,19.1933,14.538,11.5702,0.575,-0.3257,22.43,-0.0019,-0.025,0.7291,0
+arsenic_mg_kg,As,Primary_Ens_TreeLinearPair_FE1b,True,305,129,-0.0277,0.0257,2.7588,0.407,1.9397,0.2537,0.1338,0.0407,0.0168,2.6511,2.0031,1.5908,0.1733,0.3049,3.62,0.0445,1.73,0.0634,0

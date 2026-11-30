@@ -1,0 +1,310 @@
+{
+  "Pb": {
+    "target": "lead_mg_kg",
+    "primary_model_artifact": "models/final_models/primary_ensemble_Pb.joblib",
+    "component_artifacts": [
+      "models/final_models/single_extratrees_Pb.joblib",
+      "models/final_models/single_huber_log1p_Pb.joblib"
+    ],
+    "feature_config": "FE1b_Prune_Coords_And_LandUse",
+    "raw_input_columns_accepted": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "latitude",
+      "longitude",
+      "land_use",
+      "region_cluster"
+    ],
+    "effective_features_used": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "region_cluster"
+    ],
+    "hyperparameters": {
+      "ExtraTrees_Raw": {
+        "n_estimators": 300,
+        "min_samples_split": 2,
+        "min_samples_leaf": 3,
+        "max_features": "sqrt",
+        "max_depth": null
+      },
+      "Huber_Log1p": {
+        "alpha": 1.0,
+        "epsilon": 1.1
+      }
+    },
+    "predictability_flag": "PREDICTIVE"
+  },
+  "Cd": {
+    "target": "cadmium_mg_kg",
+    "primary_model_artifact": "models/final_models/primary_ensemble_Cd.joblib",
+    "component_artifacts": [
+      "models/final_models/single_extratrees_Cd.joblib",
+      "models/final_models/single_huber_log1p_Cd.joblib"
+    ],
+    "feature_config": "FE1b_Prune_Coords_And_LandUse",
+    "raw_input_columns_accepted": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "latitude",
+      "longitude",
+      "land_use",
+      "region_cluster"
+    ],
+    "effective_features_used": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "region_cluster"
+    ],
+    "hyperparameters": {
+      "ExtraTrees_Raw": {
+        "n_estimators": 300,
+        "min_samples_split": 2,
+        "min_samples_leaf": 12,
+        "max_features": "sqrt",
+        "max_depth": 6
+      },
+      "Huber_Log1p": {
+        "alpha": 0.01,
+        "epsilon": 2.0
+      }
+    },
+    "predictability_flag": "PREDICTIVE"
+  },
+  "Cr": {
+    "target": "chromium_mg_kg",
+    "primary_model_artifact": "models/final_models/primary_ensemble_Cr.joblib",
+    "component_artifacts": [
+      "models/final_models/single_extratrees_Cr.joblib",
+      "models/final_models/single_huber_log1p_Cr.joblib"
+    ],
+    "feature_config": "FE1b_Prune_Coords_And_LandUse",
+    "raw_input_columns_accepted": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "latitude",
+      "longitude",
+      "land_use",
+      "region_cluster"
+    ],
+    "effective_features_used": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "region_cluster"
+    ],
+    "hyperparameters": {
+      "ExtraTrees_Raw": {
+        "n_estimators": 300,
+        "min_samples_split": 6,
+        "min_samples_leaf": 12,
+        "max_features": 0.7,
+        "max_depth": 14
+      },
+      "Huber_Log1p": {
+        "alpha": 0.01,
+        "epsilon": 1.35
+      }
+    },
+    "predictability_flag": "PREDICTIVE"
+  },
+  "Ni": {
+    "target": "nickel_mg_kg",
+    "primary_model_artifact": "models/final_models/primary_ensemble_Ni.joblib",
+    "component_artifacts": [
+      "models/final_models/single_extratrees_Ni.joblib",
+      "models/final_models/single_huber_log1p_Ni.joblib"
+    ],
+    "feature_config": "FE1b_Prune_Coords_And_LandUse",
+    "raw_input_columns_accepted": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "latitude",
+      "longitude",
+      "land_use",
+      "region_cluster"
+    ],
+    "effective_features_used": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "region_cluster"
+    ],
+    "hyperparameters": {
+      "ExtraTrees_Raw": {
+        "n_estimators": 300,
+        "min_samples_split": 2,
+        "min_samples_leaf": 8,
+        "max_features": 1.0,
+        "max_depth": 14
+      },
+      "Huber_Log1p": {
+        "alpha": 0.01,
+        "epsilon": 1.75
+      }
+    },
+    "predictability_flag": "PREDICTIVE"
+  },
+  "Zn": {
+    "target": "zinc_mg_kg",
+    "primary_model_artifact": "models/final_models/primary_ensemble_Zn.joblib",
+    "component_artifacts": [
+      "models/final_models/single_extratrees_Zn.joblib",
+      "models/final_models/single_huber_log1p_Zn.joblib"
+    ],
+    "feature_config": "FE1b_Prune_Coords_And_LandUse",
+    "raw_input_columns_accepted": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "latitude",
+      "longitude",
+      "land_use",
+      "region_cluster"
+    ],
+    "effective_features_used": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "region_cluster"
+    ],
+    "hyperparameters": {
+      "ExtraTrees_Raw": {
+        "n_estimators": 300,
+        "min_samples_split": 6,
+        "min_samples_leaf": 12,
+        "max_features": 0.5,
+        "max_depth": 14
+      },
+      "Huber_Log1p": {
+        "alpha": 0.01,
+        "epsilon": 2.0
+      }
+    },
+    "predictability_flag": "PREDICTIVE"
+  },
+  "Cu": {
+    "target": "copper_mg_kg",
+    "primary_model_artifact": "models/final_models/primary_ensemble_Cu.joblib",
+    "component_artifacts": [
+      "models/final_models/single_extratrees_Cu.joblib",
+      "models/final_models/single_huber_log1p_Cu.joblib"
+    ],
+    "feature_config": "FE1b_Prune_Coords_And_LandUse",
+    "raw_input_columns_accepted": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "latitude",
+      "longitude",
+      "land_use",
+      "region_cluster"
+    ],
+    "effective_features_used": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "region_cluster"
+    ],
+    "hyperparameters": {
+      "ExtraTrees_Raw": {
+        "n_estimators": 500,
+        "min_samples_split": 6,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "max_depth": null
+      },
+      "Huber_Log1p": {
+        "alpha": 5.0,
+        "epsilon": 1.1
+      }
+    },
+    "predictability_flag": "PREDICTIVE"
+  },
+  "As": {
+    "target": "arsenic_mg_kg",
+    "primary_model_artifact": "models/final_models/primary_ensemble_As.joblib",
+    "component_artifacts": [
+      "models/final_models/single_extratrees_As.joblib",
+      "models/final_models/single_huber_log1p_As.joblib"
+    ],
+    "feature_config": "FE1b_Prune_Coords_And_LandUse",
+    "raw_input_columns_accepted": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "latitude",
+      "longitude",
+      "land_use",
+      "region_cluster"
+    ],
+    "effective_features_used": [
+      "soil_ph",
+      "soil_ec_dSm",
+      "soc_pct",
+      "clay_pct",
+      "silt_pct",
+      "sand_pct",
+      "region_cluster"
+    ],
+    "hyperparameters": {
+      "ExtraTrees_Raw": {
+        "n_estimators": 300,
+        "min_samples_split": 2,
+        "min_samples_leaf": 12,
+        "max_features": "sqrt",
+        "max_depth": 6
+      },
+      "Huber_Log1p": {
+        "alpha": 40.0,
+        "epsilon": 2.0
+      }
+    },
+    "predictability_flag": "NON_PREDICTABLE_NEAR_BASELINE"
+  }
+}

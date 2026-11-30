@@ -1,0 +1,43 @@
+{
+  "stage": "Stage 13: Ensemble Learning Experiments",
+  "data_partition": "data/splits/train_dev.csv ONLY (n=313; test_holdout.csv untouched)",
+  "outer_cv": "5-fold StratifiedKFold (random_state=42, stratified by region_cluster)",
+  "inner_cv_for_weights_and_stacking": "4-fold StratifiedKFold inside each outer training fold",
+  "retention_recommendation": {
+    "retain_ensemble_as_final_candidate": true,
+    "recommended_primary_ensemble": "Ens_SimpleAvg_TreeLinearPair_FE1b",
+    "members": ["ExtraTrees_Raw (FE1b)", "Huber_Log1p (FE1b)"],
+    "weights": [0.5, 0.5],
+    "6metal_mean_cv": {
+      "r2": 0.4086,
+      "r2_std": 0.0838,
+      "rmse": 29.3166,
+      "mae": 19.8145,
+      "spearman_rho": 0.6143,
+      "overfit_gap": 0.0501
+    },
+    "recommended_secondary_ensembles": [
+      {
+        "name": "Ens_WeightedSimplex_Reg005_Tailored7",
+        "6metal_r2": 0.4085,
+        "6metal_rmse": 29.3114,
+        "6metal_mae": 19.9013,
+        "role": "Diversified 7-model convex-weighted benchmark incorporating FE8 (Ni/Zn/Cu) and FE0 RF (Cr)."
+      },
+      {
+        "name": "Ens_SimpleAvg_Core6_FE1b",
+        "6metal_r2": 0.4062,
+        "6metal_mae": 19.7973,
+        "6metal_spearman_rho": 0.6192,
+        "role": "Best rank-order correlation (rho=0.6192) and lowest ensemble MAE (19.80 mg/kg)."
+      }
+    ],
+    "metal_specific_note": {
+      "Ni": "Ens_Stack_RidgeCV_Core6_FE1b reached R2=0.5737 (+0.0229 over best single 0.5508), though unconstrained opposing weights (+2.15/-1.53) hurt Zn/Pb/Cu; Ens_SimpleAvg_TreeLinearPair_FE1b already achieves Ni R2=0.5564 (+0.0083 over ExtraTrees_Raw FE1b in 4/5 folds).",
+      "Cr": "Ens_Stack_NonNegRidge50_Tailored7 reached R2=0.4201 (+0.0068 over RF_Raw FE0 0.4133; 5/5 folds over ExtraTrees FE1b).",
+      "Zn": "Best single tuned ExtraTrees_Raw (FE8) R2=0.3451 slightly outperforms all ensembles (max 0.3432), showing ensembles are not universally superior.",
+      "As": "Remains non-predictable (best ensemble R2=-0.0174 vs Dummy_Mean -0.0190)."
+    },
+    "scientific_rationale": "Because base model OOF residuals correlate at r=0.972-0.989, complex unconstrained meta-learners (RidgeCV/Huber stacking) overfit collinear predictions on n=250 inner training rows. In contrast, the parsimonious 50/50 Simple Average of ExtraTrees_Raw (FE1b) and Huber_Log1p (FE1b) requires zero meta-parameter estimation, improves 6-metal mean CV R2 (0.4051 -> 0.4086) and RMSE (29.44 -> 29.32) while matching Huber_Log1p MAE (19.81 vs 19.77) and cutting overfit gap to 0.0501."
+  }
+}
