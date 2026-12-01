@@ -1,0 +1,115 @@
+{
+  "stage": "Stage 15: Explainable AI (XAI) Analysis",
+  "models_explained": [
+    "Primary_Ens_TreeLinearPair_FE1b (50% ExtraTrees_Raw + 50% Huber_Log1p)",
+    "ExtraTrees_Raw (FE1b_Prune_Coords_And_LandUse)",
+    "Huber_Log1p (FE1b_Prune_Coords_And_LandUse)"
+  ],
+  "retuned_or_modified_after_test": false,
+  "upstream_and_model_digests_verified_unmodified": true,
+  "sha256_digests": {
+    "DataSet.csv": "0b9d55a35de0b78e2b721f1dfb7fd140a87ec3169938965e1afecd246cd084d5",
+    "cleaned_soil_dataset.csv": "e1ada8c30e776c42a6a8f3a8e74b9a968d2d85915df2ad1265ca6d7c9e02abfc",
+    "train_dev.csv": "ff0715112f781644a5f3207fad9c95c262175069db1e1455e96969fc9f54e007",
+    "test_holdout.csv": "25a717f2322d26cfc219085632c8846f36ce23c60dade9e4fffb53377c72a845",
+    "models/primary_ensemble_As.joblib": "c4393823b8ec86395b8041f7b5be55c1717ebf545aad6cbb00e5ee6ccafdfff8",
+    "models/primary_ensemble_Cd.joblib": "8cac4c5a33a2ecedeebb3475ad995f1557a3beccd3c045dc4f0093b925f12271",
+    "models/primary_ensemble_Cr.joblib": "b685550b115570fae5e07aa4e80945337486fb712f940fa7e5342f1e30d3ba75",
+    "models/primary_ensemble_Cu.joblib": "c30a05009ff4e72b8bcdce667c31fd6fbd86b433a0d3c64a39667a73de0ea519",
+    "models/primary_ensemble_Ni.joblib": "e0ae7f5e913b8fc84d1ae48b44db7f43928bc1edc58830a90f93d7a2d94f516d",
+    "models/primary_ensemble_Pb.joblib": "7da7bbcadd79bc56deb45670ae97507a1393490a085617ef6ba0b203da40ef7f",
+    "models/primary_ensemble_Zn.joblib": "5d58f83a4af74dde2eece725ffd268ac858c12e15b20b05360308a8989e27828",
+    "models/single_extratrees_As.joblib": "2f22f95d321b20b39db3072d639a701e12ff675f97691d5383d510cac9110f0a",
+    "models/single_extratrees_Cd.joblib": "b7f11e64b31226edb69d6722f88b4547799118b0cf379af61a4c30b94177189d",
+    "models/single_extratrees_Cr.joblib": "488f66faf943144bc536f24107feb89d3720bcb6e03789c3851eed24e7c9af0a",
+    "models/single_extratrees_Cu.joblib": "2c344f1b571db230558f4af0a0124d84146c42f88eb5c762b5c18bff4ea4a176",
+    "models/single_extratrees_Ni.joblib": "500670121ec7da3734118e09a8060c9e6958ea1bac3b9953cef5589791d621e1",
+    "models/single_extratrees_Pb.joblib": "962879bfaa409c0cae67f25196152cdde12a256e777c09acb2e04aa3ae94f0ad",
+    "models/single_extratrees_Zn.joblib": "2022e9405feea56e9f4fd067f7134f464849f5f6b3551664a6b722977d79f607",
+    "models/single_huber_log1p_As.joblib": "703dfd22d57e670fa505622a7eafec0aaeff5cedb574bd6a747dfc1c60118c49",
+    "models/single_huber_log1p_Cd.joblib": "c1642c7e8e952fc6f299cf35aa3390e8e63989b145997ca395f00cb8091ae9be",
+    "models/single_huber_log1p_Cr.joblib": "10e90e78fe3bfff4f90c67498ddd263ad9458eb601fff7f88cea603e82f99084",
+    "models/single_huber_log1p_Cu.joblib": "20d32df98e009366bb44d08967bbef1491e000952104f11cf9e3901dd2d814c7",
+    "models/single_huber_log1p_Ni.joblib": "3f7ee0a9873f2c35e78409c9ad1fdf9aaf14ff42f970a0fc2449b5cfd22c6533",
+    "models/single_huber_log1p_Pb.joblib": "f9791a664513acf32346214fb9bc2ae1238ab007719d7a03ea8657d7231b1d18",
+    "models/single_huber_log1p_Zn.joblib": "dfe46177cc6912a551a97427b0c0b70d8dddc2a3f6cbcdebfea34bbccfdff7d1"
+  },
+  "shap_methodology": {
+    "algorithm": "Exact Interventional (Marginal) Shapley Values over all 2^7 = 128 domain-feature coalitions",
+    "background_dataset": "Full train_dev set (n=313; n=305 for As)",
+    "efficiency_verification": {
+      "Pb": {
+        "dev_max_efficiency_error": 2.842170943040401e-14,
+        "test_max_efficiency_error": 1.4210854715202004e-14,
+        "base_primary_mg_kg": 34.6179
+      },
+      "Cd": {
+        "dev_max_efficiency_error": 4.440892098500626e-16,
+        "test_max_efficiency_error": 2.220446049250313e-16,
+        "base_primary_mg_kg": 0.691
+      },
+      "Cr": {
+        "dev_max_efficiency_error": 5.684341886080802e-14,
+        "test_max_efficiency_error": 5.684341886080802e-14,
+        "base_primary_mg_kg": 106.7161
+      },
+      "Ni": {
+        "dev_max_efficiency_error": 1.4210854715202004e-14,
+        "test_max_efficiency_error": 2.842170943040401e-14,
+        "base_primary_mg_kg": 45.1071
+      },
+      "Zn": {
+        "dev_max_efficiency_error": 2.842170943040401e-14,
+        "test_max_efficiency_error": 2.842170943040401e-14,
+        "base_primary_mg_kg": 83.3935
+      },
+      "Cu": {
+        "dev_max_efficiency_error": 1.4210854715202004e-14,
+        "test_max_efficiency_error": 1.4210854715202004e-14,
+        "base_primary_mg_kg": 45.8994
+      },
+      "As": {
+        "dev_max_efficiency_error": 8.881784197001252e-16,
+        "test_max_efficiency_error": 8.881784197001252e-16,
+        "base_primary_mg_kg": 4.7597
+      }
+    },
+    "reason_for_exact_coalition_shap": "shap library not installed in environment; 7 effective features allow exact 2^7=128 coalition evaluation with zero sampling error and exact linearity across ensemble components."
+  },
+  "permutation_methodology": {
+    "dev_oof": "5-fold StratifiedKFold OOF permutation importance (n_repeats=30, random_state=42)",
+    "unseen_test": "Frozen Stage 14 models on test_holdout (n_repeats=50, random_state=42)",
+    "grouped_blocks": {
+      "region_cluster": [
+        "region_cluster"
+      ],
+      "texture_group": [
+        "clay_pct",
+        "silt_pct",
+        "sand_pct"
+      ],
+      "soil_chemistry_group": [
+        "soil_ph",
+        "soil_ec_dSm",
+        "soc_pct"
+      ],
+      "all_intrinsic_soil_group": [
+        "soil_ph",
+        "soil_ec_dSm",
+        "soc_pct",
+        "clay_pct",
+        "silt_pct",
+        "sand_pct"
+      ]
+    }
+  },
+  "environment": {
+    "python_version": "3.11.9",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "scikit_learn": "1.8.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0"
+  },
+  "elapsed_seconds_plots": 4.34
+}

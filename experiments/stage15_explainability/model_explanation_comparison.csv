@@ -1,0 +1,8 @@
+symbol,rho_primary_dev_perm_vs_test_perm,rho_primary_dev_perm_vs_dev_shap,rho_et_shap_vs_huber_shap,rho_et_mdi_vs_et_shap,primary_dev_region_shap_share_pct,et_dev_region_shap_share_pct,huber_dev_region_shap_share_pct
+Pb,0.25,0.75,0.3214,0.8929,88.47,88.31,83.87
+Cd,0.2857,0.9643,0.75,0.8571,83.89,89.49,77.39
+Cr,0.3214,0.7143,-0.0357,0.9643,79.66,87.95,71.06
+Ni,0.7143,0.9643,0.8214,0.9643,76.37,78.97,73.11
+Zn,0.8571,0.9286,0.75,1.0,82.95,88.65,75.37
+Cu,0.4286,0.8214,0.8929,0.8929,71.37,78.35,63.93
+As,0.3929,0.8929,0.0714,0.9643,49.82,57.8,40.05

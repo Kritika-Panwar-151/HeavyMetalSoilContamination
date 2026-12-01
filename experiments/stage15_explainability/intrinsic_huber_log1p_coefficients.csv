@@ -1,0 +1,78 @@
+target,symbol,data_partition,model_name,encoded_feature,feature_clean,is_region_dummy,beta_log1p_full_dev,abs_beta_full_dev,mult_factor_exp_beta,pct_change_1plusy_approx,beta_cv5_mean,beta_cv5_sd,intercept_full_dev,effect_unit
+lead_mg_kg,Pb,train_dev,Huber_Log1p,num_regular__soil_ph,soil_ph,False,-0.042167,0.042167,0.9587,-4.13,-0.040965,0.011476,3.500331,Per 1 SD of x in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,num_regular__clay_pct,clay_pct,False,-0.013001,0.013001,0.9871,-1.29,-0.014884,0.014426,3.500331,Per 1 SD of x in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,num_regular__silt_pct,silt_pct,False,0.013515,0.013515,1.0136,1.36,0.01413,0.002968,3.500331,Per 1 SD of x in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,num_regular__sand_pct,sand_pct,False,-0.005145,0.005145,0.9949,-0.51,-0.004372,0.012704,3.500331,Per 1 SD of x in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,num_skewed_log1p__soil_ec_dSm,soil_ec_dSm,False,0.013818,0.013818,1.0139,1.39,0.013358,0.009122,3.500331,Per 1 SD of log1p(x) in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,num_skewed_log1p__soc_pct,soc_pct,False,-0.016676,0.016676,0.9835,-1.65,-0.015196,0.0208,3.500331,Per 1 SD of log1p(x) in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,cat__region_cluster_Cauvery_Delta,region_cluster_Cauvery_Delta,True,-0.456273,0.456273,0.6336,-36.64,-0.458485,0.014197,3.500331,Binary OHE indicator (0 vs 1) in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,cat__region_cluster_Chennai_Ennore,region_cluster_Chennai_Ennore,True,0.782778,0.782778,2.1875,118.75,0.782437,0.027702,3.500331,Binary OHE indicator (0 vs 1) in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,cat__region_cluster_Coimbatore_Tiruppur,region_cluster_Coimbatore_Tiruppur,True,-0.422468,0.422468,0.6554,-34.46,-0.420723,0.036184,3.500331,Binary OHE indicator (0 vs 1) in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,cat__region_cluster_Ranipet_Vellore,region_cluster_Ranipet_Vellore,True,0.272011,0.272011,1.3126,31.26,0.272296,0.029613,3.500331,Binary OHE indicator (0 vs 1) in log1p(y) space
+lead_mg_kg,Pb,train_dev,Huber_Log1p,cat__region_cluster_Salem_Dharmapuri,region_cluster_Salem_Dharmapuri,True,-0.176061,0.176061,0.8386,-16.14,-0.175525,0.020298,3.500331,Binary OHE indicator (0 vs 1) in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,num_regular__soil_ph,soil_ph,False,-0.001083,0.001083,0.9989,-0.11,-0.001074,0.008076,0.413187,Per 1 SD of x in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,num_regular__clay_pct,clay_pct,False,-0.001505,0.001505,0.9985,-0.15,-0.001402,0.003474,0.413187,Per 1 SD of x in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,num_regular__silt_pct,silt_pct,False,0.008174,0.008174,1.0082,0.82,0.008246,0.003151,0.413187,Per 1 SD of x in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,num_regular__sand_pct,sand_pct,False,-0.008705,0.008705,0.9913,-0.87,-0.008844,0.00388,0.413187,Per 1 SD of x in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,num_skewed_log1p__soil_ec_dSm,soil_ec_dSm,False,0.01988,0.01988,1.0201,2.01,0.020284,0.005278,0.413187,Per 1 SD of log1p(x) in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,num_skewed_log1p__soc_pct,soc_pct,False,0.006604,0.006604,1.0066,0.66,0.006766,0.008425,0.413187,Per 1 SD of log1p(x) in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,cat__region_cluster_Cauvery_Delta,region_cluster_Cauvery_Delta,True,0.105001,0.105001,1.1107,11.07,0.104335,0.011909,0.413187,Binary OHE indicator (0 vs 1) in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,cat__region_cluster_Chennai_Ennore,region_cluster_Chennai_Ennore,True,0.173998,0.173998,1.1901,19.01,0.174109,0.014016,0.413187,Binary OHE indicator (0 vs 1) in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,cat__region_cluster_Coimbatore_Tiruppur,region_cluster_Coimbatore_Tiruppur,True,-0.081394,0.081394,0.9218,-7.82,-0.080535,0.015962,0.413187,Binary OHE indicator (0 vs 1) in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,cat__region_cluster_Ranipet_Vellore,region_cluster_Ranipet_Vellore,True,0.295048,0.295048,1.3432,34.32,0.294868,0.024735,0.413187,Binary OHE indicator (0 vs 1) in log1p(y) space
+cadmium_mg_kg,Cd,train_dev,Huber_Log1p,cat__region_cluster_Salem_Dharmapuri,region_cluster_Salem_Dharmapuri,True,-0.079587,0.079587,0.9235,-7.65,-0.079624,0.022917,0.413187,Binary OHE indicator (0 vs 1) in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,num_regular__soil_ph,soil_ph,False,-0.03408,0.03408,0.9665,-3.35,-0.033768,0.015144,4.430843,Per 1 SD of x in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,num_regular__clay_pct,clay_pct,False,0.009396,0.009396,1.0094,0.94,0.010358,0.015656,4.430843,Per 1 SD of x in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,num_regular__silt_pct,silt_pct,False,-0.03099,0.03099,0.9695,-3.05,-0.031272,0.009038,4.430843,Per 1 SD of x in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,num_regular__sand_pct,sand_pct,False,0.029756,0.029756,1.0302,3.02,0.029358,0.011652,4.430843,Per 1 SD of x in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,num_skewed_log1p__soil_ec_dSm,soil_ec_dSm,False,0.082629,0.082629,1.0861,8.61,0.081328,0.016271,4.430843,Per 1 SD of log1p(x) in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,num_skewed_log1p__soc_pct,soc_pct,False,0.055964,0.055964,1.0576,5.76,0.055421,0.020202,4.430843,Per 1 SD of log1p(x) in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,cat__region_cluster_Cauvery_Delta,region_cluster_Cauvery_Delta,True,-0.601163,0.601163,0.5482,-45.18,-0.601935,0.039955,4.430843,Binary OHE indicator (0 vs 1) in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,cat__region_cluster_Chennai_Ennore,region_cluster_Chennai_Ennore,True,-0.634582,0.634582,0.5302,-46.98,-0.632332,0.064945,4.430843,Binary OHE indicator (0 vs 1) in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,cat__region_cluster_Coimbatore_Tiruppur,region_cluster_Coimbatore_Tiruppur,True,0.430702,0.430702,1.5383,53.83,0.427923,0.034816,4.430843,Binary OHE indicator (0 vs 1) in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,cat__region_cluster_Ranipet_Vellore,region_cluster_Ranipet_Vellore,True,0.770124,0.770124,2.16,116.0,0.770517,0.034461,4.430843,Binary OHE indicator (0 vs 1) in log1p(y) space
+chromium_mg_kg,Cr,train_dev,Huber_Log1p,cat__region_cluster_Salem_Dharmapuri,region_cluster_Salem_Dharmapuri,True,0.035634,0.035634,1.0363,3.63,0.035483,0.043659,4.430843,Binary OHE indicator (0 vs 1) in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,num_regular__soil_ph,soil_ph,False,0.007883,0.007883,1.0079,0.79,0.008576,0.005083,3.778614,Per 1 SD of x in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,num_regular__clay_pct,clay_pct,False,0.023209,0.023209,1.0235,2.35,0.023479,0.010056,3.778614,Per 1 SD of x in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,num_regular__silt_pct,silt_pct,False,-0.014913,0.014913,0.9852,-1.48,-0.014945,0.005741,3.778614,Per 1 SD of x in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,num_regular__sand_pct,sand_pct,False,-0.002119,0.002119,0.9979,-0.21,-0.002194,0.009814,3.778614,Per 1 SD of x in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,num_skewed_log1p__soil_ec_dSm,soil_ec_dSm,False,-0.047703,0.047703,0.9534,-4.66,-0.047604,0.010757,3.778614,Per 1 SD of log1p(x) in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,num_skewed_log1p__soc_pct,soc_pct,False,0.098824,0.098824,1.1039,10.39,0.09789,0.007703,3.778614,Per 1 SD of log1p(x) in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,cat__region_cluster_Cauvery_Delta,region_cluster_Cauvery_Delta,True,-0.331607,0.331607,0.7178,-28.22,-0.331445,0.022627,3.778614,Binary OHE indicator (0 vs 1) in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,cat__region_cluster_Chennai_Ennore,region_cluster_Chennai_Ennore,True,0.435572,0.435572,1.5458,54.58,0.435132,0.034225,3.778614,Binary OHE indicator (0 vs 1) in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,cat__region_cluster_Coimbatore_Tiruppur,region_cluster_Coimbatore_Tiruppur,True,-0.358131,0.358131,0.699,-30.1,-0.358274,0.037043,3.778614,Binary OHE indicator (0 vs 1) in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,cat__region_cluster_Ranipet_Vellore,region_cluster_Ranipet_Vellore,True,-0.390062,0.390062,0.677,-32.3,-0.389539,0.019991,3.778614,Binary OHE indicator (0 vs 1) in log1p(y) space
+nickel_mg_kg,Ni,train_dev,Huber_Log1p,cat__region_cluster_Salem_Dharmapuri,region_cluster_Salem_Dharmapuri,True,0.643891,0.643891,1.9039,90.39,0.643848,0.02037,3.778614,Binary OHE indicator (0 vs 1) in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,num_regular__soil_ph,soil_ph,False,0.012147,0.012147,1.0122,1.22,0.012951,0.01566,4.264388,Per 1 SD of x in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,num_regular__clay_pct,clay_pct,False,0.013782,0.013782,1.0139,1.39,0.013023,0.01162,4.264388,Per 1 SD of x in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,num_regular__silt_pct,silt_pct,False,-0.003886,0.003886,0.9961,-0.39,-0.00401,0.010078,4.264388,Per 1 SD of x in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,num_regular__sand_pct,sand_pct,False,-0.007355,0.007355,0.9927,-0.73,-0.006698,0.006931,4.264388,Per 1 SD of x in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,num_skewed_log1p__soil_ec_dSm,soil_ec_dSm,False,-0.001324,0.001324,0.9987,-0.13,-0.0015,0.01869,4.264388,Per 1 SD of log1p(x) in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,num_skewed_log1p__soc_pct,soc_pct,False,0.08333,0.08333,1.0869,8.69,0.084035,0.018048,4.264388,Per 1 SD of log1p(x) in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,cat__region_cluster_Cauvery_Delta,region_cluster_Cauvery_Delta,True,0.077246,0.077246,1.0803,8.03,0.077816,0.02299,4.264388,Binary OHE indicator (0 vs 1) in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,cat__region_cluster_Chennai_Ennore,region_cluster_Chennai_Ennore,True,-0.242439,0.242439,0.7847,-21.53,-0.244799,0.029059,4.264388,Binary OHE indicator (0 vs 1) in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,cat__region_cluster_Coimbatore_Tiruppur,region_cluster_Coimbatore_Tiruppur,True,0.589902,0.589902,1.8038,80.38,0.590824,0.012001,4.264388,Binary OHE indicator (0 vs 1) in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,cat__region_cluster_Ranipet_Vellore,region_cluster_Ranipet_Vellore,True,-0.220719,0.220719,0.8019,-19.81,-0.220612,0.022775,4.264388,Binary OHE indicator (0 vs 1) in log1p(y) space
+zinc_mg_kg,Zn,train_dev,Huber_Log1p,cat__region_cluster_Salem_Dharmapuri,region_cluster_Salem_Dharmapuri,True,-0.203252,0.203252,0.8161,-18.39,-0.203622,0.020328,4.264388,Binary OHE indicator (0 vs 1) in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,num_regular__soil_ph,soil_ph,False,-0.006696,0.006696,0.9933,-0.67,-0.005278,0.016956,3.733908,Per 1 SD of x in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,num_regular__clay_pct,clay_pct,False,0.032635,0.032635,1.0332,3.32,0.033519,0.005936,3.733908,Per 1 SD of x in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,num_regular__silt_pct,silt_pct,False,-0.03209,0.03209,0.9684,-3.16,-0.032068,0.008757,3.733908,Per 1 SD of x in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,num_regular__sand_pct,sand_pct,False,0.010664,0.010664,1.0107,1.07,0.009886,0.011175,3.733908,Per 1 SD of x in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,num_skewed_log1p__soil_ec_dSm,soil_ec_dSm,False,-0.011594,0.011594,0.9885,-1.15,-0.010217,0.015302,3.733908,Per 1 SD of log1p(x) in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,num_skewed_log1p__soc_pct,soc_pct,False,0.07605,0.07605,1.079,7.9,0.075541,0.005668,3.733908,Per 1 SD of log1p(x) in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,cat__region_cluster_Cauvery_Delta,region_cluster_Cauvery_Delta,True,0.079253,0.079253,1.0825,8.25,0.077978,0.016014,3.733908,Binary OHE indicator (0 vs 1) in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,cat__region_cluster_Chennai_Ennore,region_cluster_Chennai_Ennore,True,-0.203738,0.203738,0.8157,-18.43,-0.206812,0.022324,3.733908,Binary OHE indicator (0 vs 1) in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,cat__region_cluster_Coimbatore_Tiruppur,region_cluster_Coimbatore_Tiruppur,True,0.486649,0.486649,1.6269,62.69,0.485096,0.024076,3.733908,Binary OHE indicator (0 vs 1) in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,cat__region_cluster_Ranipet_Vellore,region_cluster_Ranipet_Vellore,True,-0.171398,0.171398,0.8425,-15.75,-0.170492,0.027914,3.733908,Binary OHE indicator (0 vs 1) in log1p(y) space
+copper_mg_kg,Cu,train_dev,Huber_Log1p,cat__region_cluster_Salem_Dharmapuri,region_cluster_Salem_Dharmapuri,True,-0.190673,0.190673,0.8264,-17.36,-0.185817,0.024548,3.733908,Binary OHE indicator (0 vs 1) in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,num_regular__soil_ph,soil_ph,False,0.017414,0.017414,1.0176,1.76,0.017585,0.008827,1.702416,Per 1 SD of x in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,num_regular__clay_pct,clay_pct,False,-0.010287,0.010287,0.9898,-1.02,-0.009855,0.00711,1.702416,Per 1 SD of x in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,num_regular__silt_pct,silt_pct,False,0.002484,0.002484,1.0025,0.25,0.00221,0.006892,1.702416,Per 1 SD of x in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,num_regular__sand_pct,sand_pct,False,0.005941,0.005941,1.006,0.6,0.006074,0.003071,1.702416,Per 1 SD of x in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,num_skewed_log1p__soil_ec_dSm,soil_ec_dSm,False,0.024218,0.024218,1.0245,2.45,0.024391,0.007235,1.702416,Per 1 SD of log1p(x) in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,num_skewed_log1p__soc_pct,soc_pct,False,-0.014207,0.014207,0.9859,-1.41,-0.014354,0.00879,1.702416,Per 1 SD of log1p(x) in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,cat__region_cluster_Cauvery_Delta,region_cluster_Cauvery_Delta,True,-0.066445,0.066445,0.9357,-6.43,-0.063367,0.009572,1.702416,Binary OHE indicator (0 vs 1) in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,cat__region_cluster_Chennai_Ennore,region_cluster_Chennai_Ennore,True,-0.026563,0.026563,0.9738,-2.62,-0.025409,0.01361,1.702416,Binary OHE indicator (0 vs 1) in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,cat__region_cluster_Coimbatore_Tiruppur,region_cluster_Coimbatore_Tiruppur,True,0.05572,0.05572,1.0573,5.73,0.053021,0.014125,1.702416,Binary OHE indicator (0 vs 1) in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,cat__region_cluster_Ranipet_Vellore,region_cluster_Ranipet_Vellore,True,-0.000231,0.000231,0.9998,-0.02,-0.000516,0.016999,1.702416,Binary OHE indicator (0 vs 1) in log1p(y) space
+arsenic_mg_kg,As,train_dev,Huber_Log1p,cat__region_cluster_Salem_Dharmapuri,region_cluster_Salem_Dharmapuri,True,0.03752,0.03752,1.0382,3.82,0.036264,0.014857,1.702416,Binary OHE indicator (0 vs 1) in log1p(y) space

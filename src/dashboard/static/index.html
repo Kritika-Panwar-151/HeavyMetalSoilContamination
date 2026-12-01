@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tamil Nadu Soil Heavy Metal ML Research Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Dashboard Modules">
+      <div class="brand">
+        <div class="brand-badge">STAGE 16</div>
+        <h1>Soil Heavy Metal<br />ML Research System</h1>
+        <p class="brand-sub">Multi-Target Regression &amp; XAI</p>
+      </div>
+      <nav class="nav-list" id="nav-list">
+        <button class="nav-btn active" data-tab="overview"><span>1.</span> Dataset Overview</button>
+        <button class="nav-btn" data-tab="eda"><span>2.</span> Exploratory Data Analysis</button>
+        <button class="nav-btn" data-tab="lab"><span>3.</span> Experiment Laboratory</button>
+        <button class="nav-btn" data-tab="comparison"><span>4.</span> Model Comparison</button>
+        <button class="nav-btn" data-tab="ensembles"><span>5.</span> Ensemble Laboratory</button>
+        <button class="nav-btn" data-tab="explainability"><span>6.</span> Explainability (XAI)</button>
+        <button class="nav-btn" data-tab="prediction"><span>7.</span> Final Prediction</button>
+        <button class="nav-btn" data-tab="final_eval"><span>8.</span> Final Model Evaluation</button>
+      </nav>
+      <div class="sidebar-footer" id="integrity-box">
+        <div class="status-dot ok"></div>
+        <div>
+          <div class="footer-title">Pipeline Integrity</div>
+          <div class="footer-meta" id="integrity-text">Checking SHA-256...</div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">1. Dataset Overview</h2>
+          <p id="page-subtitle" class="subtitle">Cleaned dataset (n = 448), master 70/30 regional split, missingness, and target distributions.</p>
+        </div>
+        <div class="topbar-badges">
+          <span class="pill pill-dev">Dev Split: train_dev (n=313 / As=305)</span>
+          <span class="pill pill-test">Locked Test: test_holdout (n=135 / As=129)</span>
+        </div>
+      </header>
+
+      <div id="tooltip" class="chart-tooltip hidden" role="status"></div>
+
+      <!-- Module 1: Dataset Overview -->
+      <section id="tab-overview" class="tab-panel active"></section>
+
+      <!-- Module 2: Exploratory Data Analysis -->
+      <section id="tab-eda" class="tab-panel"></section>
+
+      <!-- Module 3: Experiment Laboratory -->
+      <section id="tab-lab" class="tab-panel"></section>
+
+      <!-- Module 4: Model Comparison -->
+      <section id="tab-comparison" class="tab-panel"></section>
+
+      <!-- Module 5: Ensemble Laboratory -->
+      <section id="tab-ensembles" class="tab-panel"></section>
+
+      <!-- Module 6: Explainability -->
+      <section id="tab-explainability" class="tab-panel"></section>
+
+      <!-- Module 7: Final Prediction -->
+      <section id="tab-prediction" class="tab-panel"></section>
+
+      <!-- Module 8: Final Model Evaluation -->
+      <section id="tab-final_eval" class="tab-panel"></section>
+    </main>
+  </div>
+
+  <!-- Lightbox dialog for inspecting high-res Stage 2-15 figures -->
+  <dialog id="figure-modal" class="figure-modal">
+    <div class="modal-header">
+      <strong id="modal-title">Figure</strong>
+      <button id="modal-close" class="btn btn-secondary" type="button">Close</button>
+    </div>
+    <div class="modal-body">
+      <img id="modal-img" alt="Diagnostic Figure" />
+    </div>
+  </dialog>
+
+  <script src="/static/charts.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
